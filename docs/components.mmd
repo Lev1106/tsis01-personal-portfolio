@@ -1,0 +1,11 @@
+flowchart LR
+    U[Visitor Browser] --> UI[HTML / CSS Portfolio]
+    UI --> LANG[JS Language Manager]
+    LANG --> MODE[C++ IDE Mode]
+    UI --> AUTH[Authentication UI]
+    UI --> MSG[Guestbook & Messaging UI]
+    AUTH --> API[PHP API]
+    MSG --> API
+    API --> SEC[Session + CSRF + Validation]
+    SEC --> DB[(MySQL Users + Messages)]
+    SEC --> MOD[Owner Moderation]

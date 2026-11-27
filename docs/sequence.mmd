@@ -1,0 +1,24 @@
+sequenceDiagram
+    autonumber
+    actor Visitor
+    participant UI as Browser UI
+    participant API as PHP API
+    participant DB as MySQL
+    actor Owner
+    Visitor->>UI: Sign up / sign in
+    UI->>API: POST register/login + CSRF
+    API->>DB: Check/insert user and password hash
+    DB-->>API: Authorized account
+    API-->>UI: Session-bound user
+    Visitor->>UI: Send private message
+    UI->>API: POST message(visibility=private)
+    API->>DB: Insert message
+    API-->>UI: Confirmation
+    Owner->>API: GET inbox (admin session)
+    API->>DB: Select owner inbox
+    DB-->>API: Private messages
+    API-->>Owner: Message and sender
+    Owner->>API: POST reply
+    API->>DB: Store reply for original message
+    Visitor->>API: GET mine
+    API-->>Visitor: Only own notes and replies
