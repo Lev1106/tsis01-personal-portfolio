@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef1ea">
+  <meta name="description" content="Lev Beloussov — computer science student, competitive programmer and aspiring ML engineer. Projects, ideas and ways to connect.">
+  <meta property="og:title" content="Lev Beloussov — building, learning, competing">
+  <meta property="og:description" content="Computer science, algorithms, machine learning and things worth building.">
+  <title>Lev Beloussov — Developer & Competitive Programmer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Lev Beloussov home"><span class="brand-symbol">L<span class="brand-punct">.</span></span><span class="brand-name">Lev Beloussov</span></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#work" data-i18n="navWork">Work</a>
+      <a href="#journey" data-i18n="navJourney">Journey</a>
+      <a href="#guestbook" data-i18n="navGuestbook">Guestbook</a>
+    </nav>
+    <div class="top-actions">
+      <label class="lang-switch"><span class="sr-only">Site language</span>
+        <select id="language" aria-label="Site language"><option value="en">EN</option><option value="ru">RU</option><option value="kk">ҚАЗ</option><option value="cpp">C++</option></select>
+      </label>
+      <button class="btn btn-outline btn-small" id="accountBtn" type="button"><span data-i18n="navLogin">Sign in</span><span class="admin-badge" id="unreadBadge" hidden></span></button>
+      <button class="menu-button" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="standardSite">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="status"><span class="status-dot"></span><span data-i18n="status">KBTU student · building what's next</span></div>
+        <p class="overline" data-i18n="eyebrow">HELLO, WORLD. I'M LEV.</p>
+        <h1 id="hero-title" data-i18n-html="heroTitle">I make <em>ideas</em><br>work in code<span class="orange-dot">.</span></h1>
+        <p class="hero-lead" data-i18n="heroLead">Competitive programming, thoughtful interfaces, and a growing obsession with machine learning. Currently learning in public and building things that matter.</p>
+        <div class="hero-ctas"><a href="#work" class="btn btn-primary" data-i18n="explore">Explore my work ↗</a><a href="#guestbook" class="btn btn-text" data-i18n="sayHello">Leave a message ↗</a></div>
+        <div class="hero-bottom"><span class="hero-small" data-i18n="heroBottom">Based in Almaty, Kazakhstan</span><span class="hero-divider"></span><span class="hero-small">CS · ALGORITHMS · ML</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract illustration of code and engineering">
+        <div class="hero-orbit hero-orbit-1"></div><div class="hero-orbit hero-orbit-2"></div>
+        <div class="hero-visual-plate"><span class="visual-topline"><span class="visual-led"></span> system.out / lev</span><strong>01<span>/</span>∞</strong><span class="visual-sub" data-i18n="visualCaption">always in progress</span></div>
+        <div class="float-chip float-top">&lt;/&gt; <span>create()</span></div><div class="float-chip float-bottom"><span class="chip-sun">✳</span> iterate()</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of interest"><div class="ticker-inner"><span>COMPETITIVE PROGRAMMING</span><b>✳</b><span>MACHINE LEARNING</span><b>✳</b><span>SOFTWARE ENGINEERING</span><b>✳</b><span>ALGORITHMS</span><b>✳</b><span>COMPETITIVE PROGRAMMING</span><b>✳</b><span>MACHINE LEARNING</span></div></section>
+
+    <section class="section-wrap content-section about" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><p class="overline"><span>01 /</span> <span data-i18n="aboutLabel">THE PERSON</span></p><h2 id="about-title" data-i18n-html="aboutTitle">Curious by default.<br><em>Engineer</em> by choice.</h2></div>
+      <div class="about-layout">
+        <div class="about-main"><p class="large-copy" data-i18n="aboutLead">I'm Lev, a computer science student at KBTU. I like problems that look impossible until you find the right abstraction.</p><p class="muted-copy" data-i18n="aboutText">My world moves between algorithms, software products and machine learning. I enjoy understanding how systems actually work, competing in programming contests and turning rough ideas into useful experiences.</p><div class="about-tags"><span>КБТУ</span><span>C++</span><span>Python</span><span>Machine Learning</span><span>ICPC</span></div></div>
+        <aside class="fact-card"><p class="fact-label" data-i18n="quickFacts">QUICK FACTS</p><dl><div><dt data-i18n="factUniversity">University</dt><dd>KBTU</dd></div><div><dt data-i18n="factFocus">Focus</dt><dd>ML / NLP engineering</dd></div><div><dt data-i18n="factInterest">Off the clock</dt><dd data-i18n="factAnswer">Problem solving, games, new ideas</dd></div><div><dt data-i18n="factMindset">Mindset</dt><dd>while (curious) learn();</dd></div></dl></aside>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section work" id="work" aria-labelledby="work-title">
+      <div class="section-heading section-heading-row"><div><p class="overline"><span>02 /</span> <span data-i18n="workLabel">SELECTED WORK</span></p><h2 id="work-title" data-i18n-html="workTitle">Things I <em>build.</em></h2></div><p class="muted-copy section-intro" data-i18n="workIntro">Experiments, competition tools and interface engineering. Still evolving, always intentional.</p></div>
+      <div class="projects">
+        <article class="project-card project-featured"><div class="project-art project-art-one"><span class="project-art-index">P/01</span><div class="graph-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><span class="art-floating">Δ rating &gt; 0 ?</span></div><div class="project-details"><div class="project-meta"><span>ML / PYTHON</span><span data-i18n="inProgress">EXPERIMENTAL</span></div><h3 data-i18n="project1Title">Codeforces Rating Predictor</h3><p data-i18n="project1Text">An experiment predicting whether a contestant gains or loses rating after a round, using contest history and feature engineering.</p><span class="project-arrow">↗</span></div></article>
+        <article class="project-card"><div class="project-art project-art-two"><div class="mini-ui"><div class="mini-ui-head"><i></i><i></i><i></i></div><div class="mini-ui-column"><div></div><div></div><div></div></div><div class="mini-ui-chart"></div></div><span class="project-art-index">P/02</span></div><div class="project-details"><div class="project-meta"><span>WEB / PRODUCT</span><span data-i18n="ongoing">ONGOING</span></div><h3 data-i18n="project2Title">Learning Interfaces</h3><p data-i18n="project2Text">User interfaces for interactive learning: thoughtful UX, responsive layouts and feedback-driven iteration.</p><span class="project-arrow">↗</span></div></article>
+        <article class="project-card"><div class="project-art project-art-three"><div class="terminal-art"><span>$ ./solve</span><span>reading input...</span><span>thinking differently_</span><span class="terminal-success">✓ accepted</span></div><span class="project-art-index">P/03</span></div><div class="project-details"><div class="project-meta"><span>C++ / ALGORITHMS</span><span data-i18n="always">ALWAYS</span></div><h3 data-i18n="project3Title">Competitive Programming</h3><p data-i18n="project3Text">Practice, contests and algorithmic problem solving. Finding elegant solutions under real time pressure.</p><span class="project-arrow">↗</span></div></article>
+      </div>
+    </section>
+
+    <section class="dark-section" id="journey" aria-labelledby="journey-title"><div class="section-wrap journey-grid"><div><p class="overline"><span>03 /</span> <span data-i18n="journeyLabel">THE JOURNEY</span></p><h2 id="journey-title" data-i18n-html="journeyTitle">A few <em>milestones.</em></h2><p data-i18n="journeyIntro">Every result starts with curiosity and a lot of unfinished drafts.</p></div><div class="timeline"><div class="timeline-item"><span class="timeline-year">2026</span><div><h3 data-i18n="milestone1Title">2nd · ICPC Kazakhstan Qualifier</h3><p data-i18n="milestone1Text">A team result that made the countless practice hours worth it.</p></div></div><div class="timeline-item"><span class="timeline-year">2026</span><div><h3 data-i18n="milestone2Title">4th · ICPC Quarterfinal</h3><p data-i18n="milestone2Text">Another reminder that progress is made one problem at a time.</p></div></div><div class="timeline-item"><span class="timeline-year">NOW</span><div><h3 data-i18n="milestone3Title">Studying computer science at KBTU</h3><p data-i18n="milestone3Text">Exploring algorithms, computer systems, statistics and software engineering.</p></div></div><div class="timeline-item"><span class="timeline-year">NEXT</span><div><h3 data-i18n="milestone4Title">Toward ML & NLP engineering</h3><p data-i18n="milestone4Text">Building practical skills and products where models meet real users.</p></div></div></div></div></section>
+
+    <section class="section-wrap content-section guestbook" id="guestbook" aria-labelledby="guestbook-title"><div class="section-heading section-heading-row"><div><p class="overline"><span>04 /</span> <span data-i18n="guestbookLabel">GUESTBOOK & CONTACT</span></p><h2 id="guestbook-title" data-i18n-html="guestbookTitle">Say something <em>good.</em></h2></div><p class="muted-copy section-intro" data-i18n="guestbookIntro">Sign in to leave a public note, or write to me privately. Reading the site and guestbook never requires an account.</p></div>
+      <div class="guestbook-layout"><div class="compose-card"><span class="compose-icon">↗</span><h3 data-i18n="composeTitle">Have something in mind?</h3><p data-i18n="composeText">Ask a question, share an idea, or just say hello. I'll see private notes in my inbox.</p><div class="compose-buttons"><button class="btn btn-primary" id="privateBtn" type="button" data-i18n="privateCTA">Message Lev privately</button><button class="btn btn-outline" id="publicBtn" type="button" data-i18n="publicCTA">Write in guestbook</button></div><p class="privacy-note" data-i18n="privacyNote">Please don't share sensitive personal information in public messages.</p></div><div class="guestbook-feed"><div class="feed-head"><h3 data-i18n="latestNotes">From the guestbook</h3><span>PUBLIC / EVERYONE</span></div><div id="guestbookFeed" aria-live="polite"><p class="feed-empty" data-i18n="loadingPosts">Loading messages…</p></div></div></div>
+    </section>
+  </main>
+
+  <main id="cppSite" class="cpp-shell" hidden>
+    <div class="ide-window">
+      <div class="ide-titlebar"><div class="ide-dots"><i></i><i></i><i></i></div><span>lev-workspace — Visual Studio Code (probably)</span><div class="ide-title-actions">C++ 20</div></div>
+      <div class="ide-layout">
+        <aside class="ide-explorer"><span class="explorer-caption">EXPLORER</span><strong>▾ LEV-WORKSPACE</strong><div id="ideFiles"></div><div class="explorer-help"><span>▧</span><span data-i18n="ideHelp">Try the terminal below.</span></div></aside>
+        <div class="ide-main"><div class="ide-tabs"><span id="activeFileTab">lev.cpp</span><span class="ide-modified">●</span></div><div class="ide-breadcrumb">lev-workspace <span>›</span> <span id="ideBreadcrumb">lev.cpp</span></div><div class="ide-code-row"><div id="lineNumbers" class="line-numbers" aria-hidden="true"></div><pre id="ideCode" class="ide-code" aria-label="C++ source code"></pre></div><div class="ide-terminal"><div class="terminal-header"><span>TERMINAL</span><span class="terminal-label">bash — lev.dev</span></div><div class="terminal-scroll" id="terminalOutput" aria-live="polite"><div>Welcome to lev-workspace. Type <strong>help</strong> to see commands.</div></div><form class="terminal-input-row" id="terminalForm"><label for="terminalInput">lev@kbtu:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" aria-label="Terminal command" placeholder="help"></form></div></div>
+      </div><div class="ide-status"><span>● No errors, only features</span><span>UTF-8 &nbsp; C++ &nbsp; ☕ 100%</span></div>
+    </div>
+    <div class="cpp-action-row"><button class="btn btn-primary" id="cppRun" type="button">▶ Run lev.cpp</button><button class="btn btn-outline" id="cppContact" type="button">✉ contact_me()</button><button class="btn btn-outline" id="cppBack" type="button">← Back to English</button></div>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><div><strong>Lev Beloussov<span class="orange-dot">.</span></strong><p data-i18n="footerLine">Made with curiosity and a questionable amount of coffee.</p></div><div class="footer-right"><span>© <span id="year">2026</span> LEV BELOUSSOV</span><a href="privacy.php" data-i18n="privacyLink">Privacy</a><a href="#top" data-i18n="backToTop">Back to top ↑</a></div></div></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button type="button" class="modal-close" id="closeModal" aria-label="Close dialog">×</button><p class="overline" id="modalEyebrow">LEV / CONNECT</p><h2 id="modalTitle">Welcome back</h2><p class="modal-description" id="modalDescription"></p><div id="modalBody"></div><div class="modal-feedback" id="modalFeedback" role="status" aria-live="polite"></div></div></div>
+</body></html>
