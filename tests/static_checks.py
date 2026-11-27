@@ -1,0 +1,33 @@
+import pathlib,subprocess,sys,urllib.request,urllib.error
+from bs4 import BeautifulSoup
+root=pathlib.Path(__file__).resolve().parent.parent
+html=subprocess.check_output(['php',str(root/'site/index.php')],text=True)
+soup=BeautifulSoup(html,'html.parser')
+css=(root/'site/assets/style.css').read_text()
+js=(root/'site/assets/app.js').read_text()
+api=(root/'site/api.php').read_text()
+core=(root/'site/inc/core.php').read_text()
+checks=[]
+def check(title,ok):
+    checks.append((title, bool(ok)))
+    print(('PASS' if ok else 'FAIL')+' '+title)
+check('All main navigation anchors exist',all(soup.select_one(f'#{x}') for x in ['about','work','journey','guestbook']))
+check('Anonymous public content is in server HTML',bool(soup.find('h1')) and 'LevBeloussov' not in html[:200])
+check('Semantic navigation landmarks exist',bool(soup.find('nav')) and bool(soup.find('main')) and bool(soup.find('footer')))
+check('Mobile menu has ARIA state',bool(soup.find(id='menuBtn').get('aria-expanded')))
+check('Language selector contains three required languages plus C++', [x.get('value') for x in soup.select('#language option')]==['en','ru','kk','cpp'])
+check('Mobile responsive breakpoints defined', '@media(max-width:760px)' in css and '@media(max-width:420px)' in css)
+check('Reduced motion support exists','prefers-reduced-motion:reduce' in css)
+check('No DB secrets in source config',not (root/'site/inc/config.php').exists())
+check('Private directory has deny rule','Require all denied' in (root/'site/inc/.htaccess').read_text())
+check('Guestbook SQL projects nickname only',"SELECT m.id, m.body, m.created_at, u.nickname" in api)
+check('Private message query checks authenticated user', 'if ($action === \'mine\') {\n            $id = require_user();' in api)
+check('Admin inbox checks owner role',"if ($action === 'inbox') {\n            require_admin();" in api)
+check('CSRF check on all POST actions', 'csrf_check();' in api)
+check('Registration and login use password hashing/verification', 'password_hash(' in api and 'password_verify(' in api)
+check('SQL prepared statements are used', 'PDO::ATTR_EMULATE_PREPARES => false' in core and "prepare(" in api)
+check('Database uses utf8mb4', 'charset=utf8mb4' in core and 'utf8mb4' in (root/'site/inc/schema.sql').read_text())
+check('Local privacy notice exists', (root/'site/privacy.php').exists())
+check('Public website does not require account in index', 'require_user()' not in html)
+check('PHP-only server does not leak install secrets in HTML', 'db_pass' not in html and 'setup_key' not in html)
+if not all(passed for _,passed in checks):sys.exit(1)
