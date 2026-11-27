@@ -1,0 +1,70 @@
+# Lev Beloussov — Personal Portfolio
+
+An original multilingual personal portfolio with a public guestbook, private messages, registration, author replies, and a playful C++ IDE mode. Written for **KBTU Software Engineering / TSIS #01**.
+
+## Stack
+
+- Frontend: semantic HTML, CSS, vanilla JavaScript (no paid services, no build step).
+- Backend: PHP 8+, PDO MySQL/MariaDB, sessions and password hashing.
+- Hosting: InfinityFree free PHP/MySQL + free subdomain + HTTPS.
+- Languages: Kazakh (`kk`), Russian (`ru`), English (`en`) + bonus **C++ IDE** novelty mode.
+
+No Vercel, Render, NPM account, paid API, or Telegram bot is required.
+
+## What works once database and hosting are configured
+
+- Public content and public guestbook are viewable without authentication.
+- Register with nickname, first name, last name and password; login/logout.
+- Public guestbook posts; private messages visible only to sender and owner.
+- Owner dashboard with unread private messages, replies and public-post moderation.
+- Three-language switching and the additional C++ editor with file browser and terminal commands.
+- Responsive layout, keyboard-usable controls, simple rate limits and security-focused defaults.
+
+## Offline visual preview
+
+Open `site/preview.html` in a browser to inspect the public pages, language switching and the C++ joke mode without hosting. Messaging and accounts require a live PHP/MySQL server. Do not upload `preview.html` to your public host (it is an offline snapshot).
+
+## Quick start (InfinityFree)
+
+Read **[docs/DEPLOY.md](docs/DEPLOY.md)**. In short:
+
+1. Register a free site on InfinityFree and enable HTTPS.
+2. Create MySQL database; import `site/inc/schema.sql` via phpMyAdmin.
+3. Copy `site/inc/config.example.php` to `site/inc/config.php`, fill in DB credentials and a random 32+ character setup key.
+4. Upload the **contents of `site/`** to your site `htdocs/` directory via FTP/File Manager (not the surrounding documentation/tests).
+5. Open `/install.php`, enter the setup key, create the owner/admin account. **Delete install.php from the server immediately afterward.**
+6. Open your site and test live on phone and PC. See tests and submission documentation.
+
+On a local machine with PHP and MySQL extensions, run `php -S localhost:8777 -t site` after configuring a local database. The public site can also be previewed before the DB is configured, but the guestbook/login will report unavailability.
+
+## File map
+
+- `site/index.php` — public UI
+- `site/assets/style.css` — visual system + responsive + IDE theme
+- `site/assets/app.js` — translation dictionaries, guestbook, auth UI, IDE terminal
+- `site/api.php` — same-origin JSON endpoints for website interactions
+- `site/install.php` — one-time admin setup (remove after use)
+- `site/privacy.php` — privacy notice
+- `site/inc/core.php` — sessions, database, CSRF, validation and helpers
+- `site/inc/schema.sql` — database structure
+- `site/inc/config.example.php` — config template, never place real credentials in Git
+- `docs/` — requirements, architecture, two editable Mermaid diagrams, source-based submission notes, test plan, usage and AI workflow
+- `tests/` — executable checks with truthful reports
+
+## Security and limitations
+
+This is a student demonstration website and **not** an end-to-end encrypted messenger. Avoid sending sensitive information. Public posts appear immediately and can be hidden by the owner. Names are visible to the owner only; public posts show nicknames. No account password recovery or email-based verification is implemented; automatic account deletion must be handled by the owner. The owner dashboard itself is where private notes arrive; instant Telegram delivery is not supported on InfinityFree free hosting.
+
+This repository contains no real user passwords, API keys, hosting credentials, or students' grade records. **Do not commit `site/inc/config.php`.**
+
+## Credits / content provenance
+
+Design and code are original for this project. External dependencies: optionally hosted fonts `DM Sans`, `DM Mono`, and `Manrope` (SIL Open Font License); built-in system-font fallbacks. All illustration elements are CSS or local original SVG. Public personal facts should be confirmed by the site owner before publishing. The C++ mode is intentional satire and is **not** an actual C++ compiler.
+
+## Testing
+
+Run `bash tests/run.sh` and review `docs/TEST_PLAN.md` and `tests/TEST_RESULTS.md`. Live database/authentication, deployment, HTTPS, and mobile-browser checks **must be run on the deployed site**; offline checks do not prove them. Do not mark these checks PASS until observed.
+
+## Assignment evidence
+
+`evidence/03_AI_Evidence_DRAFT.md` is an honest preliminary evidence record and template. It is **not** a fabricated set of six exchanges. Export actual, complete AI prompts and responses from the development platform before submitting; see `docs/SUBMISSION.md`. The teacher's first two required submission filenames were not visible in the provided reference photos.
