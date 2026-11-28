@@ -21,4 +21,4 @@ Project scope: a public multilingual student portfolio with optional authenticat
 - `php -S 127.0.0.1:8777 -t site` (PHP server for preview; DB-dependent actions need MySQL configured)
 
 ## Acceptance criteria
-Refer to `docs/REQUIREMENTS.md` and `docs/TEST_PLAN.md`. All checks that require a deployed MySQL/InfinityFree environment remain pending until tested live. Do not claim a test passed unless it ran and actual output was observed.
+Refer to `docs/REQUIREMENTS.md` and `docs/TEST_PLAN.md`. Live MySQL and InfinityFree acceptance evidence is recorded as T01–T20 in `docs/TEST_PLAN.md` and the editable Google Docs report. New changes require corresponding retesting before updating the evidence. Do not mark an unexecuted test as PASS.

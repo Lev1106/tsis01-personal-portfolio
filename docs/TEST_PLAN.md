@@ -27,31 +27,31 @@ The teacher requires at least **12 executed tests** and a requirements traceabil
 | T19 | NFR-09 | HTTPS + direct inc/config.php request | Public HTTPS and credentials unavailable | PASS (HTTPS, protected source files denied) |
 | T20 | FR-08 | Form validation: short/long body and cooldown | Invalid input rejected; valid accepted | PASS (input validation and duplicate nickname rejection) |
 
-## Traceability matrix
+## Traceability matrix — final recorded outcomes (28 November 2026)
 
-| Requirement | Tests | Status as of local preparation |
+| Requirement | Tests | Observed outcome |
 |---|---|---|
-| FR-01 | T01 | Pending live |
-| FR-02 | T02 | Pending owner verification |
-| FR-03 | T03 | Pending browser |
-| FR-04 | T04 | Translation dictionary parity passed; browser pending |
-| FR-05 | T05 | Five files + commands checked; browser pending |
-| FR-06 | T06, T20 | Validators passed; MySQL pending |
-| FR-07 | T07, T16 | Source checked; MySQL pending |
-| FR-08 | T08, T20 | Source checked; MySQL pending |
-| FR-09 | T09 | Source authorization checked; live pending |
-| FR-10 | T10 | Source authorization checked; live pending |
-| FR-11 | T11 | Source reviewed; live pending |
-| FR-12 | T12 | Source reviewed; live pending |
-| FR-13 | T13 | File/source verified; browser pending |
-| NFR-01 | T14 | Breakpoints checked; browser pending |
-| NFR-02 | T03, T15 | Landmarks checked; keyboard testing pending |
-| NFR-03 | T15 | Labels/reduced-motion source checked; browser pending |
-| NFR-04 | T09, T10 | Private data projection checked; live pending |
-| NFR-05 | T07, T16, T19 | CSRF/validation/source checks passed; live pending |
-| NFR-06 | T17 | Pending live |
-| NFR-07 | T02, T04 | Source separation/translation parity checked |
-| NFR-08 | T18 | Pending browser |
-| NFR-09 | T19 | Pending deployment |
+| FR-01 | T01 | PASS — public homepage |
+| FR-02 | T02 | PASS — education, ICPC, projects and plans |
+| FR-03 | T03 | PASS — navigation and mobile menu |
+| FR-04 | T04 | PASS — EN/RU/KK switching and localized UI |
+| FR-05 | T05 | PASS — simulated C++ IDE |
+| FR-06 | T06, T20 | PASS — registration and invalid/duplicate input |
+| FR-07 | T07, T16 | PASS — login and unauthorized access checks |
+| FR-08 | T08, T20 | PASS — public guestbook and validation |
+| FR-09 | T09 | PASS — private-message visibility |
+| FR-10 | T10 | PASS — owner inbox access |
+| FR-11 | T11 | PASS — owner replies |
+| FR-12 | T12 | PASS — public-post moderation |
+| FR-13 | T13 | PASS — privacy page in all languages |
+| NFR-01 | T14 | PASS — responsive at 390/768/1024/1440px |
+| NFR-02 | T03, T15 | PASS — navigation and labeled controls |
+| NFR-03 | T15 | PASS — tested focus behavior |
+| NFR-04 | T09, T10 | PASS — private/public separation |
+| NFR-05 | T07, T16, T19 | PASS — CSRF, auth, protected files |
+| NFR-06 | T17 | PASS for asset availability only; formal load-time SLA not measured |
+| NFR-07 | Static suite | PASS — separated PHP/JS/CSS and translations |
+| NFR-08 | T18 | PASS — Chromium and headless Firefox checks |
+| NFR-09 | T19 | PASS — HTTPS and protected resources on InfinityFree |
 
-**Important:** Real acceptance requires observed post-deployment results. The local test script checks PHP/JS syntax, validators, translation parity, source-level security and basic page structure, not live database transactions or browser rendering.
+The local source suite and the subsequently recorded hosted application tests are distinct forms of evidence. The deployed website was inspected in browsers and through its API. The independent peer's qualitative feedback is recorded in `tests/TEST_RESULTS.md`.

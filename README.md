@@ -69,4 +69,4 @@ Run `bash tests/run.sh` and review `docs/TEST_PLAN.md` and `tests/TEST_RESULTS.m
 
 ## Assignment evidence
 
-`evidence/03_AI_Evidence_DRAFT.md` is an honest preliminary evidence record and template. It is **not** a fabricated set of six exchanges. Export actual, complete AI prompts and responses from the development platform before submitting; see `docs/SUBMISSION.md`. The teacher's first two required submission filenames were not visible in the provided reference photos.
+The required five-item submission is prepared: `01_Report.pdf` (exported from the editable Google Docs report), `02_Source.zip` (this repository with version history), `03_AI_Evidence.pdf` (six exchanges and evaluations), `04_Demo.txt` (public URL, source revision and limitations) and `05_presentation.pptx` (development overview). See `docs/SUBMISSION.md` for the checklist. The public deployment is verified at https://lev1106.infinityfree.me/.

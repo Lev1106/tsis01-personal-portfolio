@@ -24,14 +24,7 @@ Run: `bash tests/run.sh` from repository root.
 | `POST /api.php?action=register` with no CSRF | HTTP 403 (JSON error) |
 | `GET /api.php?action=guestbook` without configured MySQL | HTTP 503 (expected in local unconfigured environment) |
 
-**NOT executed / not proven:**
-
-- Actual MySQL registration, login, guestbook persistence, owner inbox, replies and moderation. Test database is not configured in this environment; local PHP has no MySQL PDO driver.
-- Real end-to-end browser rendering/keyboard tests. The available Chromium installation is managed with a URL-blocking policy, so a local navigation test was not possible.
-- Mobile overflow measurements, browser cross-compatibility, live host SSL, source-directory protection and free-hosting limits.
-- Deployment/public HTTPS address and final host smoke tests.
-
-Do not report the pending items as PASS. Record live results in `docs/TEST_PLAN.md` once they are actually observed.
+**Scope of 27 November local run:** The offline PHP environment did not have a configured MySQL database or an unrestricted local Chromium browser, so the table above describes source and local HTTP tests only. Additional live database, browser, authentication and hosting results were subsequently recorded on 28 November in the section below and in `docs/TEST_PLAN.md`.
 
 ## Published InfinityFree checks (28 November 2026)
 
