@@ -6,12 +6,14 @@ An original multilingual personal portfolio with a public guestbook, private mes
 
 - Frontend: semantic HTML, CSS, vanilla JavaScript (no paid services, no build step).
 - Backend: PHP 8+, PDO MySQL/MariaDB, sessions and password hashing.
-- Hosting: InfinityFree free PHP/MySQL + free subdomain + HTTPS.
+- Hosting: InfinityFree free PHP/MySQL + free subdomain + HTTPS: https://lev1106.infinityfree.me/.
 - Languages: Kazakh (`kk`), Russian (`ru`), English (`en`) + bonus **C++ IDE** novelty mode.
+- Education: KBTU 6B06102 Computer Systems and Software (ВТиПО), 21 unique completed courses (23 semester records), ICPC results.
+- Privacy: past-school name intentionally not published, no grades or identifiers. The author portrait is hosted on the original InfinityFree site.
 
 No Vercel, Render, NPM account, paid API, or Telegram bot is required.
 
-## What works once database and hosting are configured
+## Features verified on the deployed website
 
 - Public content and public guestbook are viewable without authentication.
 - Register with nickname, first name, last name and password; login/logout.

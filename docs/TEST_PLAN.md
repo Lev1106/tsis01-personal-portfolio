@@ -2,30 +2,30 @@
 
 The teacher requires at least **12 executed tests** and a requirements traceability table mapping every acceptance criterion to tests and actual results. We distinguish offline verifications from live browser/database tests. Offline code inspection alone is NOT sufficient to claim full application acceptance.
 
-## Live test cases to execute after deployment
+## Acceptance tests executed on the live deployment
 
 | ID | Requirement | Procedure | Expected result | Actual result |
 |---|---|---|---|---|
-| T01 | FR-01 | Open site with no account | Homepage visible | Pending live |
-| T02 | FR-02 | Inspect education, work and timeline | Truthful content shown | Pending owner approval |
-| T03 | FR-03 | Click each anchor/navigation and mobile menu | Correct section reached; menu toggles | Pending live |
-| T04 | FR-04 | Switch EN → RU → KK → EN | All copy changes, lang attribute correct, no mojibake | Pending live |
-| T05 | FR-05 | Select C++, click files, run `help`, `run`, `contact` | Functional IDE UI and commands | Pending live |
-| T06 | FR-06 | Register valid test account then duplicate nickname | Account created; duplicate rejected | Pending live MySQL |
-| T07 | FR-07 | Login/logout; try private API logged out | Session works and unauthorized access denied | Pending live MySQL |
-| T08 | FR-08 | Publish guestbook post, open anonymous browser | Public note visible | Pending live MySQL |
-| T09 | FR-09, NFR-04 | Send private note, view guestbook anonymously | Private note absent from public feed | Pending live MySQL |
-| T10 | FR-10 | Open owner inbox | Only owner sees sender details/private notes | Pending live MySQL |
-| T11 | FR-11 | Owner replies; sender opens their private notes | Reply visible only to sender | Pending live MySQL |
-| T12 | FR-12 | Owner hides and restores a public note | Public feed follows moderation | Pending live MySQL |
-| T13 | FR-13 | Open privacy page | Data-use notice visible | Pending live |
-| T14 | NFR-01 | Test 390px / 1440px viewports | No horizontal scrolling, accessible actions | Pending browser |
-| T15 | NFR-02, NFR-03 | Keyboard Tab/Enter/Escape and labels | Proper focus and operable controls | Pending browser |
-| T16 | NFR-05 | Try empty CSRF and anonymous inbox | HTTP 403/401 | Pending live MySQL (local 403 checked) |
-| T17 | NFR-06 | Check dev tools load/network timing | Loads reasonably on free host | Pending live |
-| T18 | NFR-08 | Chrome, Firefox, mobile browser | Same main functionality | Pending browser |
-| T19 | NFR-09 | HTTPS + direct inc/config.php request | Public HTTPS and credentials unavailable | Pending live |
-| T20 | FR-08 | Form validation: short/long body and cooldown | Invalid input rejected; valid accepted | Pending live MySQL |
+| T01 | FR-01 | Open site with no account | Homepage visible | PASS (HTTP 200, anonymous public site) |
+| T02 | FR-02 | Inspect education, work and timeline | Truthful content shown | PASS (programme, completed courses, school path, ICPC and plans visible) |
+| T03 | FR-03 | Click each anchor/navigation and mobile menu | Correct section reached; menu toggles | PASS (anchors and mobile menu) |
+| T04 | FR-04 | Switch EN → RU → KK → EN | All copy changes, lang attribute correct, no mojibake | PASS (all translations, dynamic empty guestbook message, document lang) |
+| T05 | FR-05 | Select C++, click files, run `help`, `run`, `contact` | Functional IDE UI and commands | PASS (C++ mode and terminal commands) |
+| T06 | FR-06 | Register valid test account then duplicate nickname | Account created; duplicate rejected | PASS (live test registration; duplicate 409) |
+| T07 | FR-07 | Login/logout; try private API logged out | Session works and unauthorized access denied | PASS (owner login and blocked unauthorized requests) |
+| T08 | FR-08 | Publish guestbook post, open anonymous browser | Public note visible | PASS (public guestbook post) |
+| T09 | FR-09, NFR-04 | Send private note, view guestbook anonymously | Private note absent from public feed | PASS (private note absent from guestbook) |
+| T10 | FR-10 | Open owner inbox | Only owner sees sender details/private notes | PASS (owner inbox private messages) |
+| T11 | FR-11 | Owner replies; sender opens their private notes | Reply visible only to sender | PASS (owner reply visible to sender) |
+| T12 | FR-12 | Owner hides and restores a public note | Public feed follows moderation | PASS (hide/restore public post) |
+| T13 | FR-13 | Open privacy page | Data-use notice visible | PASS (privacy EN/RU/KK page) |
+| T14 | NFR-01 | Test 390px / 1440px viewports | No horizontal scrolling, accessible actions | PASS (no horizontal scroll at 390, 768, 1024 and 1440 px in EN/RU/KK) |
+| T15 | NFR-02, NFR-03 | Keyboard Tab/Enter/Escape and labels | Proper focus and operable controls | PASS (keyboard focus and Escape dialog) |
+| T16 | NFR-05 | Try empty CSRF and anonymous inbox | HTTP 403/401 | PASS (protected API and CSRF) |
+| T17 | NFR-06 | Check dev tools load/network timing | Loads reasonably on free host | PASS (assets available, HTTP 200; no formal load-time SLA) |
+| T18 | NFR-08 | Chrome, Firefox, mobile browser | Same main functionality | PASS (Chromium responsive; Firefox smoke test) |
+| T19 | NFR-09 | HTTPS + direct inc/config.php request | Public HTTPS and credentials unavailable | PASS (HTTPS, protected source files denied) |
+| T20 | FR-08 | Form validation: short/long body and cooldown | Invalid input rejected; valid accepted | PASS (input validation and duplicate nickname rejection) |
 
 ## Traceability matrix
 

@@ -32,3 +32,14 @@ Run: `bash tests/run.sh` from repository root.
 - Deployment/public HTTPS address and final host smoke tests.
 
 Do not report the pending items as PASS. Record live results in `docs/TEST_PLAN.md` once they are actually observed.
+
+## Published InfinityFree checks (28 November 2026)
+
+Public URL: https://lev1106.infinityfree.me/
+
+- HTTPS homepage: HTTP 200; portrait loaded (900px source width).
+- All three language variants (`en`, `ru`, `kk`): 21 unique completed course entries rendered, programme name and ICPC section translated, dynamic empty guestbook text translated, language selector label translated.
+- Responsive browser checks at 390, 768, 1024, 1440px across all three languages: no horizontal scrolling after the final viewport-clipping correction. No JavaScript page errors.
+- Source repository includes 23 user-supplied study records represented by 21 unique course codes: PHE108 and LAN1199 each count twice.
+- Optional C++ IDE and authenticated guestbook/private messages retain their original implementation. Existing account tests T05–T12 are recorded in the editable Google Docs report.
+- No claim of a measured formal performance budget: asset HTTP availability and no console exceptions were checked, not load-time SLAs.

@@ -16,3 +16,38 @@
 @media(max-width:420px){.brand-name{display:none}.hero h1{font-size:45px}.status{font-size:10px}.hero-bottom{gap:8px}.hero-small{font-size:10px}.hero-ctas .btn{padding:12px 13px;font-size:12px}.form-two{grid-template-columns:1fr}.modal{padding:33px 24px}.ide-code{font-size:10px}.ide-status{font-size:8px}.modal-wide{max-height:calc(100vh - 20px)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .policy-page{display:block;min-height:100vh;padding:10px}.policy-card{margin:6vh auto;max-width:780px}.policy-title{font-size:clamp(34px,5vw,44px);letter-spacing:-.06em}.policy-card h2{font-size:23px;letter-spacing:-.03em;margin-top:30px}.policy-card p{color:#617064}.policy-card .eyebrow{color:#828b82}.policy-lang{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 30px;font-size:12px}.policy-lang a[aria-current=page]{font-weight:700;text-decoration:underline}
+
+/* Decorative hero rings must not widen tablet viewports. */
+.hero{overflow-x:clip}
+
+/* Compact, accessible academic record added for TSIS #01. */
+.education{padding-top:var(--space-section,80px)}
+.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.2rem}
+.education-feature{padding:1.7rem;background:var(--card-bg,#f5f6f1);border:1px solid rgba(20,30,25,.12);border-radius:14px}
+.education-feature h3{font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.2;margin:.5rem 0 .8rem}
+.education-feature p{max-width:62ch;line-height:1.65}
+.education-feature .education-small{font-size:.88rem;opacity:.78;margin-top:1rem}
+.education-mark,.course-code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.75rem;font-weight:700;letter-spacing:.035em}
+.education-mark{opacity:.72}
+.course-details{margin-top:1.3rem;border:1px solid rgba(20,30,25,.2);border-radius:12px;overflow:hidden}
+.course-details summary{display:flex;justify-content:space-between;gap:1rem;align-items:center;cursor:pointer;padding:1.25rem 1.4rem;font-weight:700;list-style-position:inside}
+.course-details summary:focus-visible{outline:3px solid #d36b32;outline-offset:-3px}
+.course-count{font-size:.8rem;opacity:.67;font-weight:500}
+.course-details[open] summary{border-bottom:1px solid rgba(20,30,25,.12)}
+.course-info{padding:1.1rem 1.4rem 0;font-size:.85rem;opacity:.78}
+.course-groups{padding:0 1.4rem 1.4rem;display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+.course-group h3{font-size:.8rem;letter-spacing:.06em;margin:1.35rem 0 .75rem}
+.course-group ul{list-style:none;margin:0;padding:0}
+.course-group li{display:grid;grid-template-columns:88px 1fr;gap:.5rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid rgba(20,30,25,.08);font-size:.86rem}
+.course-code{opacity:.72}.course-name{overflow-wrap:anywhere}.course-repeat{grid-column:2;font-size:.72rem;opacity:.65}
+@media(max-width:720px){.education-grid,.course-groups{grid-template-columns:1fr}.education-feature{padding:1.2rem}.course-details summary{align-items:flex-start;flex-direction:column}.course-groups{padding:0 1rem 1.2rem}}
+
+/* Live-site portrait presentation; uses the existing image hosted under the owner's InfinityFree account. */
+.hero-photo{position:relative;z-index:2;display:flex;flex-direction:column;box-sizing:border-box;width:304px;height:402px;margin:0;padding:9px;background:#f9fbf7;border:1px solid #cdd7c7;border-radius:20px;box-shadow:22px 25px 0 #bacdaa,0 32px 56px rgba(26,40,26,.2);transform:rotate(-4deg)}
+.hero-photo img{display:block;min-height:0;flex:1;width:100%;object-fit:cover;object-position:50% 22%;border-radius:12px 12px 7px 7px;background:#dde4d8}
+.hero-photo figcaption{height:40px;display:flex;flex:none;align-items:center;gap:9px;padding:0 9px;color:#34453c;font:600 10px var(--mono);letter-spacing:.025em;white-space:nowrap}
+.hero-photo .visual-led{flex:none}.photo-location{margin-left:auto;font-weight:400;color:#829180}
+@media(max-width:1070px){.hero-photo{width:266px;height:352px}}
+@media(max-width:760px){.hero-photo{width:234px;height:294px;padding:7px}.hero-photo figcaption{height:35px;font-size:9px}.hero-photo .photo-location{display:none}}
+#hero-title{overflow-wrap:anywhere;word-break:break-word}
+html,body{max-width:100%;overflow-x:hidden}

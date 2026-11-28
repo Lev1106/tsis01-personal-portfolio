@@ -1,36 +1,11 @@
-# Submission Package — What the photographed slides actually show
+# Submission package for TSIS #01
 
-**Visible, explicit filenames:**
+The editable engineering report is in Google Docs: https://docs.google.com/document/d/1YEtIIBPAt2inzr6olRUZ5GiP4aTFFE4KvWXv2iNXDO8/edit
 
-- `03_AI_Evidence.pdf`: exact prompts and complete AI responses from at least 6 meaningful exchanges, plus your evaluation.
-- `04_Demo.txt`: public HTTPS URL, final commit identifier, testing credentials only if the site requires authentication, and known limitations. Do not submit personal/hosting/email/repository passwords.
+The public site is live at https://lev1106.infinityfree.me/ with all mandatory languages and a mobile layout.
 
-**Not visible in photos:** exact filenames and contents of `01_...` and `02_...`, complete rubrics and any continuation slides that may exist. These are NOT invented here.
+The attached source archive includes meaningful Git history, requirements, design/UML source, privacy assessment, tested implementation, and test results. The standalone `04_Demo.txt` contains the final Git code-revision SHA, public URL and scope limitations.
 
-## Ready components
+The explicitly required `03_AI_Evidence.pdf` must include at least six **complete, genuine** prompt/response exchanges and evaluation. The source archive does not claim that this separate evidence artifact has been created; staged drafts have been removed to avoid confusion.
 
-- `docs/REQUIREMENTS.md`: project scope, audience/goals, >=8 FR and >=6 NFR, Agile plan.
-- `docs/PRIVACY_ETHICS.md`: content inventory, data classification, ethics risk assessment.
-- `docs/DESIGN.md` + `docs/sequence.mmd` + `docs/components.mmd`: sitemap, desktop/mobile wireframes, editable Mermaid diagrams, architecture, decisions and licenses.
-- `site/`: complete application source; commit history should be versioned.
-- `docs/TEST_PLAN.md` + `tests/TEST_RESULTS.md`: test plan and actual statuses, with pending deployment checks clearly labeled.
-- `evidence/03_AI_Evidence_DRAFT.md`: prompts and notes for producing honest AI evidence.
-
-## Must still be done by the owner on the deployed service
-
-1. Confirm exact personal details, translations and school information, and approve them for public posting.
-2. Create the InfinityFree site/database and install the application.
-3. Test actual database-backed features and browser compatibility; attach real screenshots/results.
-4. Export at least 6 **complete, real** AI prompt/response exchanges. Do not fabricate.
-5. Generate `03_AI_Evidence.pdf` from actual exchanges, including evaluation.
-6. Fill `04_Demo.txt` with the real public HTTPS URL and final git commit identifier, plus limitations.
-7. Confirm official names/format for the missing 01/02 files from teacher slides or instructor.
-
-## Sample 04_Demo.txt (placeholder only)
-
-```text
-Public HTTPS URL: [TO FILL AFTER INFINITYFREE DEPLOYMENT]
-Final commit identifier: [TO FILL FROM git rev-parse HEAD AFTER ALL CHANGES]
-Test credentials: Not needed to view the public site. Use a fresh teacher-test account only if you intentionally provide one; NEVER include owner login.
-Known limitations: No automated password reset; no Telegram push; owner must moderate public posts; InfinityFree quotas; C++ mode is a joke/editor visualization, not a C++ compiler.
-```
+Exact teacher-prescribed names of `01_...` and `02_...` are not shown in the supplied photographed slides. The Google Docs engineering report contains the corresponding sections.

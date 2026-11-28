@@ -4,14 +4,16 @@
 | Content | English | Russian | Kazakh | Source / owner |
 |---|---|---|---|---|
 | Biography and interests | ✓ | ✓ | ✓ | Author-provided information |
-| KBTU education and career plans | ✓ | ✓ | ✓ | Author-provided information |
+| KBTU programme 6B06102 and 21 unique completed courses (23 records) | ✓ | ✓ | ✓ | Author-provided course list; no grades |
+| Career plans and ICPC participation | ✓ | ✓ | ✓ | Author-provided information |
 | ICPC competition results | ✓ | ✓ | ✓ | Author-provided information; verify before public launch |
 | Experimental ML project | ✓ | ✓ | ✓ | Author-provided project summary; no claim of deployed accuracy |
 | Learning interface work | ✓ | ✓ | ✓ | Generalized description; no proprietary materials |
-| Icons and illustration | Language neutral | Language neutral | Language neutral | Original CSS + SVG; generic characters |
+| Owner portrait | Language neutral | Language neutral | Language neutral | Author-approved real portrait, served from the public InfinityFree portfolio |
+| Icons and decoration | Language neutral | Language neutral | Language neutral | Original CSS/SVG, text and geometric motifs |
 | Visitor messages | As submitted | As submitted | As submitted | Guestbook poster owns text; displayed only on intended visibility |
 
-Previous high school: omitted by design until the owner confirms the exact name and consents to publication; the portfolio refers to the educational path without inventing a school.
+Previous high school: secondary-school education is stated. Exact institution is not published, because it has not been supplied or approved for publication.
 
 ## Personal information categories
 - **Public:** name (Lev Beloussov), KBTU affiliation, broad CS interests, programming achievements voluntarily selected by owner, city (Almaty), hobbies and professional direction.
