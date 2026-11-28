@@ -23,7 +23,7 @@ Desktop (target 1440px):
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────┐
-│ L. Lev Beloussov   About  Work  Journey  Guestbook   [EN] [Sign in]│
+│ L. Lev Beloussov   About  Education  Work  Journey  Guestbook   [EN] [Sign in]│
 ├─────────────────────────────────────────────────────────────────────┤
 │  Tag | Big heading             ╭──────────────────────────╮         │
 │  introduction text             │ Abstract visual / card  │         │
@@ -52,7 +52,7 @@ Mobile (target 390px):
 │ [Explore] [Contact]      │
 │ Visual                   │
 ├──────────────────────────┤
-│ About                    │
+│ About + Education        │
 │ Quick facts              │
 ├──────────────────────────┤
 │ Project 1                │

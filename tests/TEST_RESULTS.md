@@ -43,3 +43,10 @@ Public URL: https://lev1106.infinityfree.me/
 - Source repository includes 23 user-supplied study records represented by 21 unique course codes: PHE108 and LAN1199 each count twice.
 - Optional C++ IDE and authenticated guestbook/private messages retain their original implementation. Existing account tests T05–T12 are recorded in the editable Google Docs report.
 - No claim of a measured formal performance budget: asset HTTP availability and no console exceptions were checked, not load-time SLAs.
+
+
+## Independent manual visitor feedback (28 November 2026)
+
+An additional peer independently tried the published personal website and reported that the features they used worked and the experience was positive. The peer's name is intentionally omitted because identifying the tester is not needed for the assignment. This is actual qualitative user feedback as supplied by the student; there is no separate step-by-step observation log, so specific browser/device information and unreported actions are not attributed to the tester. No defects were reported in this feedback.
+
+The independent feedback complements the developer's reproducible functional tests T01–T20; it does not replace their recorded test evidence or establish performance/security metrics. The developer's manual and browser-assisted verification covers mobile navigation, EN/RU/KK content, account forms, private/public messages, owner actions, keyboard behavior and HTTPS deployment. The live 768px overflow discovered during earlier testing was fixed and retested; the final 390px Kazakh heading overflow was also fixed before the final source revision.

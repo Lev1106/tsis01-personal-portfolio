@@ -68,4 +68,31 @@ Free InfinityFree hosting and free subdomain, PHP/MySQL, HTTPS, mobile and deskt
 | I5. Localization & polish | EN/RU/KK + C++ special mode, responsive layout | All main content translated and inspected on phone |
 | I6. Verification & launch | Tests, review, InfinityFree deployment, submission docs | Live test report, link, commit identifier and evidence packet ready |
 
-*The photographed assignment contains the title "Agile plan" but its detailed continuation is not visible. This iteration plan is an implementation choice, not a quoted instruction.*
+The backlog and acceptance criteria above reflect the complete TSIS #01 instructions, including the Given/When/Then user-story requirement.
+
+
+## User stories and Given/When/Then acceptance criteria
+
+| User story | Priority | Scenario and acceptance criterion | Verification |
+|---|---|---|---|
+| US-01 / AC-01 — Read the portfolio | Must | **Given** a visitor without an account, **when** they open the HTTPS homepage, **then** the introduction, education, projects and contact routes can be read without signing in. | T01, T02 |
+| US-02 / AC-02 — Switch languages | Must | **Given** the public portfolio, **when** the visitor selects Kazakh, Russian or English, **then** the navigation, education, actions, messages and HTML page language update without losing the selected section. | T04 |
+| US-03 / AC-03 — Use a phone | Must | **Given** a 390px mobile viewport, **when** the visitor opens the menu and navigates to a section, **then** all controls remain usable and the page has no horizontal scrolling. | T03, T14 |
+| US-04 / AC-04 — Create an account | Should | **Given** an unused nickname and valid required fields, **when** the visitor registers and signs in, **then** the server creates a hashed-password account and grants a session; duplicate nicknames are rejected. | T06, T07 |
+| US-05 / AC-05 — Send a private note | Should | **Given** an authenticated visitor, **when** they send a private note, **then** it appears to the owner and sender but not in the public guestbook. | T09, T10, T16 |
+| US-06 / AC-06 — Post to the guestbook | Should | **Given** an authenticated visitor, **when** they submit a public note, **then** it appears publicly and the owner may hide and restore it. | T08, T12 |
+| US-07 / AC-07 — Receive an owner reply | Could | **Given** a private note and an owner reply, **when** the sender views their own messages, **then** they can see the reply but cannot read anyone else's messages. | T11, T16 |
+| US-08 / AC-08 — Explore the C++ interface | Could | **Given** the default website, **when** the visitor selects C++ mode, **then** the simulated editor and terminal appear and the Back action returns to the portfolio. | T05 |
+
+## Prioritized product backlog and iterations
+
+| Order | Priority | Item | First iteration | Outcome |
+|---|---|---|---|---|
+| 1 | Must | Public introduction, authentic education and project content | I1-I3 | Implemented; education details expanded after review |
+| 2 | Must | EN/RU/KK, correct page language and mobile navigation | I3-I5 | Implemented; several missed labels corrected in the final pass |
+| 3 | Must | Accessibility, privacy notice, safe public presentation | I2-I5 | Implemented and checked |
+| 4 | Should | Registration, login, privacy-safe messages and guestbook | I4 | Implemented and integration-tested |
+| 5 | Should | Live InfinityFree deployment and test matrix | I6 | Published and tested |
+| 6 | Could | Stylized C++ editor/terminal | I5 | Implemented as a deliberately non-compiling demonstration |
+
+**Iteration checkpoints and changes.** The first requirements/design cycles established the public/private boundaries and architecture. The implementation cycle added the PHP/MySQL interaction layer. Review of the live prototype exposed tablet-width overflow, untranslated dynamic strings, and an education section that needed the actual programme and course inventory. The final quality cycle corrected these defects, added curriculum details and repeated tests across languages and viewport widths. Teacher-supervision artefacts correspond to five checkpoints: scope and requirements; design and UML; initial prototype; executed tests and review; deployed demo and reflection. These are the artefacts submitted for supervision, without assuming any unrecorded teacher approval.
