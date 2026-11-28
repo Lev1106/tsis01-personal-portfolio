@@ -17,7 +17,7 @@ Required submission files: `01_Report.pdf` (PDF export of the editable Google Do
 
 ## Launch and limitations
 
-Site: https://lev1106.infinityfree.me/ (InfinityFree free hosting). Launch review and final source update: 28 November 2026. HTTPS, language variants, mobile layout, image/asset availability and messaging flows are described in the Google Docs report and test record. Known limits: free hosting resource quota, no automatic recovery/email verification, no push notification, moderated public posts and simulated C++ execution. Archive is tagged by its Git commit SHA; screenshots, when included, are visual supporting evidence, and are labeled by source environment rather than presented as an unverified live browser capture.
+Site: https://lev1106.infinityfree.me/ (InfinityFree free hosting). Launch review and final source update: 28 November 2026. HTTPS, language variants, mobile layout, image/asset availability and messaging flows are described in the Google Docs report and test record. Known limits: free hosting resource quota, no automatic recovery/email verification, no push notification, moderated public posts and simulated C++ execution. Archive is tagged by its Git commit SHA; three actual public-site screenshots are included in `evidence/`: `launch-desktop-20261128.jpg` (1366px), `launch-mobile-20261128.jpg` (390px) and `launch-education-20261128.jpg`. They were captured from the deployed public HTTPS site using headless Chromium on 28 November 2026.
 
 ## Student reflection (496 words)
 

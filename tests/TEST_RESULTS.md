@@ -43,3 +43,13 @@ Public URL: https://lev1106.infinityfree.me/
 An additional peer independently tried the published personal website and reported that the features they used worked and the experience was positive. The peer's name is intentionally omitted because identifying the tester is not needed for the assignment. This is actual qualitative user feedback as supplied by the student; there is no separate step-by-step observation log, so specific browser/device information and unreported actions are not attributed to the tester. No defects were reported in this feedback.
 
 The independent feedback complements the developer's reproducible functional tests T01–T20; it does not replace their recorded test evidence or establish performance/security metrics. The developer's manual and browser-assisted verification covers mobile navigation, EN/RU/KK content, account forms, private/public messages, owner actions, keyboard behavior and HTTPS deployment. The live 768px overflow discovered during earlier testing was fixed and retested; the final 390px Kazakh heading overflow was also fixed before the final source revision.
+
+## Public-site visual launch evidence
+
+Three actual screenshots were captured with headless Chromium from `https://lev1106.infinityfree.me/` on 28 November 2026 and included in the source archive's `evidence/` folder:
+
+- `launch-desktop-20261128.jpg` — public homepage, 1366×850 browser viewport (image stored in resized JPEG form).
+- `launch-mobile-20261128.jpg` — public homepage, 390×844 browser viewport (image stored in resized JPEG form).
+- `launch-education-20261128.jpg` — education section visible in the public site, 1366×850 browser viewport (image stored in resized JPEG form).
+
+The capture script observed HTTP 200, the owner's public portrait loading, and 21 rendered unique course entries in the public education section. Only publicly accessible content appears in these screenshots.
