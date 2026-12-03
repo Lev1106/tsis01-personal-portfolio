@@ -61,7 +61,7 @@ This repository contains no real user passwords, API keys, hosting credentials, 
 
 ## Credits / content provenance
 
-Design and code are original for this project. External dependencies: optionally hosted fonts `DM Sans`, `DM Mono`, and `Manrope` (SIL Open Font License); built-in system-font fallbacks. All illustration elements are CSS or local original SVG. Public personal facts should be confirmed by the site owner before publishing. The C++ mode is intentional satire and is **not** an actual C++ compiler.
+Design and code are original for this project. External dependencies: optionally hosted fonts `DM Sans`, `DM Mono`, and `Manrope` (SIL Open Font License); built-in system-font fallbacks. All illustration elements are CSS or local original SVG. Public personal facts should be confirmed by the site owner before publishing. The C++ mode is an optional portfolio interface and is **not** an actual C++ compiler.
 
 ## Testing
 
@@ -70,3 +70,7 @@ Run `bash tests/run.sh` and review `docs/TEST_PLAN.md` and `tests/TEST_RESULTS.m
 ## Assignment evidence
 
 The required five-item submission is prepared: `01_Report.pdf` (exported from the editable Google Docs report), `02_Source.zip` (this repository with version history), `03_AI_Evidence.pdf` (six exchanges and evaluations), `04_Demo.txt` (public URL, source revision and limitations) and `05_presentation.pptx` (development overview). See `docs/SUBMISSION.md` for the checklist. The public deployment is verified at https://lev1106.infinityfree.me/.
+
+## Final release (3 December 2026)
+
+The archived public front end matches the live HTML, JavaScript and CSS verified on 3 December. The C++ mode consistently uses English and preserves vertical editor line numbers. See `tests/FINAL_RELEASE_CHECKS.md` and `evidence/` for the final verification. The server-side configuration and real credentials are intentionally excluded.

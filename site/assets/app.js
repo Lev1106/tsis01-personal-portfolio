@@ -1,20 +1,32 @@
 'use strict';
 const dictionary = {
   en: {
-    navAbout:'About',navEducation:'Education',
+    navEducation:'Education',
     languageLabel:'Site language',
-    educationLabel:'EDUCATION & EXPERIENCE',educationTitle:'Academic <em>foundation.</em>',educationIntro:'KBTU · 6B06102 · Computer Systems and Software. Completed coursework and ICPC achievements.',
-    educationMajor:'Computer Systems and Software',educationMajorDesc:'Bachelor’s programme at KBTU: computing systems, software engineering, algorithms and related disciplines.',educationSchool:'Earlier education: secondary school (name not published).',
-    educationExtra:'Outside the classroom',educationExtraDesc:'Competitive programming and ICPC: 2nd place at the Kazakhstan Qualifier and 4th at the quarterfinal (2026).',
-    coursesTitle:'Completed courses',coursesCount:'21 unique courses · 23 semester entries',coursesNote:'Grouped by subject; Physical Education and Advanced English appear twice in the provided study record. Grades and personal identifiers are not published.',
-    groupCs:'COMPUTING & SOFTWARE',groupMath:'MATHEMATICS & DATA',groupScience:'SCIENCE & PHYSICAL EDUCATION',groupGeneral:'LANGUAGES & HUMANITIES',courseRepeated:'2 entries',
-navWork:'Work',navJourney:'Journey',navGuestbook:'Guestbook',navLogin:'Sign in',navAccount:'My space',
+    educationLabel:'EDUCATION & EXPERIENCE',
+    educationTitle:'Academic <em>foundation.</em>',
+    educationIntro:'KBTU · 6B06102 · Computer Systems and Software. Completed coursework and ICPC achievements.',
+    educationMajor:'Computer Systems and Software',
+    educationMajorDesc:"Bachelor's programme at KBTU: computing systems, software engineering, algorithms and related disciplines.",
+    educationSchool:'Earlier education: Lyceum No. 165.',
+    educationExtra:'Outside the classroom',
+    educationExtraDesc:'Competitive programming and ICPC: 2nd place at the Kazakhstan Qualifier and 4th at the quarterfinal (2026).',
+    coursesTitle:'Completed courses',
+    coursesCount:'21 unique courses · 23 semester entries',
+    coursesNote:'Grouped by subject; Physical Education and Advanced English appear twice in the provided study record. Grades and personal identifiers are not published.',
+    groupCs:'COMPUTING & SOFTWARE',
+    groupMath:'MATHEMATICS & DATA',
+    groupScience:'SCIENCE & PHYSICAL EDUCATION',
+    groupGeneral:'LANGUAGES & HUMANITIES',
+    courseRepeated:'2 entries',
+
+    navAbout:'About',navEducation:'Education',navWork:'Work',navJourney:'Journey',navGuestbook:'Guestbook',navLogin:'Sign in',navAccount:'My space',
     status:'KBTU student · building what\'s next',eyebrow:"HELLO, WORLD. I'M LEV.",heroTitle:'I make <em>ideas</em><br>work in code<span class="orange-dot">.</span>',
     heroLead:'Competitive programming, thoughtful interfaces, and a growing obsession with machine learning. Currently learning in public and building things that matter.',
     explore:'Explore my work ↗',sayHello:'Leave a message ↗',heroBottom:'Based in Almaty, Kazakhstan',visualCaption:'always in progress',
     aboutLabel:'THE PERSON',aboutTitle:'Curious by default.<br><em>Engineer</em> by choice.',aboutLead:'I\'m Lev, a Computer Systems and Software student at KBTU. I like problems that look impossible until you find the right abstraction.',
     aboutText:'My world moves between algorithms, software products and machine learning. I enjoy understanding how systems actually work, competing in programming contests and turning rough ideas into useful experiences.',
-    quickFacts:'QUICK FACTS',factUniversity:'University',factSchool:'Earlier education',factSchoolAnswer:'Secondary school (name not published)',factFocus:'Focus',factInterest:'Off the clock',factAnswer:'Problem solving, games, new ideas',factMindset:'Mindset',
+    quickFacts:'QUICK FACTS',factUniversity:'University',factSchool:'Earlier education',factSchoolAnswer:'Lyceum No. 165',factFocus:'Focus',factInterest:'Off the clock',factAnswer:'Problem solving, games, new ideas',factMindset:'Mindset',
     workLabel:'SELECTED WORK',workTitle:'Things I <em>build.</em>',workIntro:'Experiments, competition tools and interface engineering. Still evolving, always intentional.',
     inProgress:'EXPERIMENTAL',ongoing:'ONGOING',always:'ALWAYS',project1Title:'Codeforces Rating Predictor',project1Text:'An experiment predicting whether a contestant gains or loses rating after a round, using contest history and feature engineering.',
     project2Title:'Learning Interfaces',project2Text:'User interfaces for interactive learning: thoughtful UX, responsive layouts and feedback-driven iteration.',
@@ -41,20 +53,32 @@ navWork:'Work',navJourney:'Journey',navGuestbook:'Guestbook',navLogin:'Sign in',
     copied:'Copied',connection:'Connection',messageVisibilityPrivate:'Private',messageVisibilityPublic:'Public',unknownDate:'Recently',
   },
   ru: {
-    navAbout:'Обо мне',navEducation:'Образование',
+    navEducation:'Образование',
     languageLabel:'Язык сайта',
-    educationLabel:'ОБРАЗОВАНИЕ И ОПЫТ',educationTitle:'Академическая <em>основа.</em>',educationIntro:'КБТУ · 6B06102 · Вычислительная техника и программное обеспечение. Пройденные предметы и участие в ICPC.',
-    educationMajor:'Вычислительная техника и программное обеспечение (ВТиПО)',educationMajorDesc:'Бакалавриат КБТУ: вычислительные системы, разработка ПО, алгоритмы и смежные дисциплины.',educationSchool:'Ранее: средняя школа (название не публикуется).',
-    educationExtra:'Вне учёбы',educationExtraDesc:'Спортивное программирование и ICPC: 2-е место на квалификации Казахстана и 4-е место в четвертьфинале (2026).',
-    coursesTitle:'Пройденные дисциплины',coursesCount:'21 уникальный предмет · 23 записи по семестрам',coursesNote:'Предметы сгруппированы. Физкультура и английский C1 повторяются в предоставленном списке дважды. Оценки и личные идентификаторы не публикуются.',
-    groupCs:'ИНФОРМАТИКА И РАЗРАБОТКА',groupMath:'МАТЕМАТИКА И ДАННЫЕ',groupScience:'ЕСТЕСТВЕННЫЕ НАУКИ И ФИЗКУЛЬТУРА',groupGeneral:'ЯЗЫКИ И ГУМАНИТАРНЫЕ',courseRepeated:'2 записи',
-navWork:'Проекты',navJourney:'Мой путь',navGuestbook:'Гостевая',navLogin:'Войти',navAccount:'Мой профиль',
+    educationLabel:'ОБРАЗОВАНИЕ И ОПЫТ',
+    educationTitle:'Академическая <em>основа.</em>',
+    educationIntro:'КБТУ · 6B06102 · Вычислительная техника и программное обеспечение. Пройденные предметы и участие в ICPC.',
+    educationMajor:'Вычислительная техника и программное обеспечение (ВТиПО)',
+    educationMajorDesc:'Бакалавриат КБТУ: вычислительные системы, разработка ПО, алгоритмы и смежные дисциплины.',
+    educationSchool:'Ранее: лицей № 165.',
+    educationExtra:'Вне учёбы',
+    educationExtraDesc:'Спортивное программирование и ICPC: 2-е место на квалификации Казахстана и 4-е место в четвертьфинале (2026).',
+    coursesTitle:'Пройденные дисциплины',
+    coursesCount:'21 уникальный предмет · 23 записи по семестрам',
+    coursesNote:'Предметы сгруппированы. Физкультура и английский C1 повторяются в предоставленном списке дважды. Оценки и личные идентификаторы не публикуются.',
+    groupCs:'ИНФОРМАТИКА И РАЗРАБОТКА',
+    groupMath:'МАТЕМАТИКА И ДАННЫЕ',
+    groupScience:'ЕСТЕСТВЕННЫЕ НАУКИ И ФИЗКУЛЬТУРА',
+    groupGeneral:'ЯЗЫКИ И ГУМАНИТАРНЫЕ',
+    courseRepeated:'2 записи',
+
+    navAbout:'Обо мне',navEducation:'Образование',navWork:'Проекты',navJourney:'Мой путь',navGuestbook:'Гостевая',navLogin:'Войти',navAccount:'Мой профиль',
     status:'Студент КБТУ · создаю новое',eyebrow:'HELLO, WORLD. Я ЛЕВ.',heroTitle:'Превращаю <em>идеи</em><br>в работающий код<span class="orange-dot">.</span>',
     heroLead:'Спортивное программирование, удобные интерфейсы и растущий интерес к машинному обучению. Учусь, экспериментирую и делаю вещи, которые имеют смысл.',
     explore:'Посмотреть проекты ↗',sayHello:'Написать мне ↗',heroBottom:'Алматы, Казахстан',visualCaption:'вечно в разработке',
     aboutLabel:'ОБО МНЕ',aboutTitle:'Любопытство по умолчанию.<br><em>Инженерия</em> по призванию.',aboutLead:'Я Лев, студент КБТУ по программе «Вычислительная техника и программное обеспечение». Мне нравятся задачи, которые кажутся нерешаемыми, пока не находишь правильную абстракцию.',
     aboutText:'Мои интересы — алгоритмы, программные продукты и машинное обучение. Люблю разбираться, как устроены системы, участвовать в контестах и превращать сырые идеи в полезные проекты.',
-    quickFacts:'КОРОТКО',factUniversity:'Университет',factSchool:'До университета',factSchoolAnswer:'Средняя школа (название не публикуется)',factFocus:'Направление',factInterest:'Помимо работы',factAnswer:'Задачи, игры и новые идеи',factMindset:'Принцип',
+    quickFacts:'КОРОТКО',factUniversity:'Университет',factSchool:'До университета',factSchoolAnswer:'Лицей № 165',factFocus:'Направление',factInterest:'Помимо работы',factAnswer:'Задачи, игры и новые идеи',factMindset:'Принцип',
     workLabel:'ИЗБРАННЫЕ ПРОЕКТЫ',workTitle:'То, что я <em>создаю.</em>',workIntro:'Эксперименты, алгоритмы, учебные интерфейсы. Всё это постоянно развивается.',
     inProgress:'ЭКСПЕРИМЕНТ',ongoing:'В ПРОЦЕССЕ',always:'ВСЕГДА',project1Title:'Прогноз рейтинга Codeforces',project1Text:'Экспериментальная модель, которая предсказывает рост или падение рейтинга после раунда по истории выступлений и признакам участника.',
     project2Title:'Образовательные интерфейсы',project2Text:'Интерфейсы интерактивного обучения: продуманный UX, адаптивная вёрстка и постоянное улучшение по обратной связи.',
@@ -79,20 +103,32 @@ navWork:'Проекты',navJourney:'Мой путь',navGuestbook:'Гостев
     copied:'Скопировано',connection:'Соединение',messageVisibilityPrivate:'Личное',messageVisibilityPublic:'Публичное',unknownDate:'Недавно',
   },
   kk: {
-    navAbout:'Мен туралы',navEducation:'Білім',
+    navEducation:'Білім',
     languageLabel:'Сайт тілі',
-    educationLabel:'БІЛІМ ЖӘНЕ ТӘЖІРИБЕ',educationTitle:'Білімнің <em>негізі.</em>',educationIntro:'ҚБТУ · 6B06102 · Есептеу техникасы және бағдарламалық қамтамасыз ету. Оқылған пәндер және ICPC жетістіктері.',
-    educationMajor:'Есептеу техникасы және бағдарламалық қамтамасыз ету',educationMajorDesc:'ҚБТУ бакалавриаты: есептеу жүйелері, бағдарламалық қамтылым әзірлеу, алгоритмдер және байланысты пәндер.',educationSchool:'Бұрынғы білім: орта мектеп (атауы жарияланбайды).',
-    educationExtra:'Сабақтан тыс',educationExtraDesc:'Спорттық бағдарламалау және ICPC: Қазақстан іріктеуінде 2-орын және ширек финалда 4-орын (2026).',
-    coursesTitle:'Оқылған пәндер',coursesCount:'21 бірегей пән · семестрлер бойынша 23 жазба',coursesNote:'Пәндер топтастырылған. Дене шынықтыру мен C1 ағылшын тілі тізімде екі рет кездеседі. Бағалар мен жеке нөмірлер жарияланбайды.',
-    groupCs:'ИНФОРМАТИКА ЖӘНЕ ӘЗІРЛЕУ',groupMath:'МАТЕМАТИКА ЖӘНЕ ДЕРЕКТЕР',groupScience:'ЖАРАТЫЛЫСТАНУ ЖӘНЕ ДЕНЕ ШЫНЫҚТЫРУ',groupGeneral:'ТІЛДЕР ЖӘНЕ ГУМАНИТАРЛЫҚ ПӘНДЕР',courseRepeated:'2 жазба',
-navWork:'Жобалар',navJourney:'Жолым',navGuestbook:'Қонақ кітабы',navLogin:'Кіру',navAccount:'Профилім',
+    educationLabel:'БІЛІМ ЖӘНЕ ТӘЖІРИБЕ',
+    educationTitle:'Білімнің <em>негізі.</em>',
+    educationIntro:'ҚБТУ · 6B06102 · Есептеу техникасы және бағдарламалық қамтамасыз ету. Оқылған пәндер және ICPC жетістіктері.',
+    educationMajor:'Есептеу техникасы және бағдарламалық қамтамасыз ету',
+    educationMajorDesc:'ҚБТУ бакалавриаты: есептеу жүйелері, бағдарламалық қамтылым әзірлеу, алгоритмдер және байланысты пәндер.',
+    educationSchool:'Алдыңғы білім: № 165 лицей.',
+    educationExtra:'Сабақтан тыс',
+    educationExtraDesc:'Спорттық бағдарламалау және ICPC: Қазақстан іріктеуінде 2-орын және ширек финалда 4-орын (2026).',
+    coursesTitle:'Оқылған пәндер',
+    coursesCount:'21 бірегей пән · семестрлер бойынша 23 жазба',
+    coursesNote:'Пәндер топтастырылған. Дене шынықтыру мен C1 ағылшын тілі тізімде екі рет кездеседі. Бағалар мен жеке нөмірлер жарияланбайды.',
+    groupCs:'ИНФОРМАТИКА ЖӘНЕ ӘЗІРЛЕУ',
+    groupMath:'МАТЕМАТИКА ЖӘНЕ ДЕРЕКТЕР',
+    groupScience:'ЖАРАТЫЛЫСТАНУ ЖӘНЕ ДЕНЕ ШЫНЫҚТЫРУ',
+    groupGeneral:'ТІЛДЕР ЖӘНЕ ГУМАНИТАРЛЫҚ ПӘНДЕР',
+    courseRepeated:'2 жазба',
+
+    navAbout:'Мен туралы',navEducation:'Білім',navWork:'Жобалар',navJourney:'Жолым',navGuestbook:'Қонақ кітабы',navLogin:'Кіру',navAccount:'Профилім',
     status:'ҚБТУ студенті · жаңа дүниелер жасаймын',eyebrow:'HELLO, WORLD. МЕН ЛЕВПІН.',heroTitle:'<em>Идеяларды</em><br>кодқа айналдырамын<span class="orange-dot">.</span>',
     heroLead:'Спорттық бағдарламалау, ыңғайлы интерфейстер және машиналық оқытуға қызығушылық. Үйренемін, тәжірибе жасаймын және пайдалы жобалар құрастырамын.',
     explore:'Жобаларды көру ↗',sayHello:'Маған жазу ↗',heroBottom:'Алматы, Қазақстан',visualCaption:'әрқашан даму үстінде',
     aboutLabel:'МЕН ТУРАЛЫ',aboutTitle:'Бәрі қызығушылықтан.<br>Таңдауым — <em>инженерия.</em>',aboutLead:'Мен Левпін, ҚБТУ-да «Есептеу техникасы және бағдарламалық қамтамасыз ету» бағдарламасында оқимын. Дұрыс шешімін тапқанша қиын көрінетін есептерді жақсы көремін.',
     aboutText:'Қызығушылықтарым — алгоритмдер, бағдарламалық өнімдер және машиналық оқыту. Жүйелердің қалай жұмыс істейтінін түсінуді, жарыстарға қатысуды және идеяларды пайдалы жобаларға айналдыруды ұнатамын.',
-    quickFacts:'ҚЫСҚАША',factUniversity:'Университет',factSchool:'Алдыңғы білім',factSchoolAnswer:'Орта мектеп (атауы жарияланбайды)',factFocus:'Бағыт',factInterest:'Бос уақытымда',factAnswer:'Есептер, ойындар, жаңа идеялар',factMindset:'Ұстаным',
+    quickFacts:'ҚЫСҚАША',factUniversity:'Университет',factSchool:'Алдыңғы білім',factSchoolAnswer:'№ 165 лицей',factFocus:'Бағыт',factInterest:'Бос уақытымда',factAnswer:'Есептер, ойындар, жаңа идеялар',factMindset:'Ұстаным',
     workLabel:'ТАҢДАЛҒАН ЖОБАЛАР',workTitle:'Менің <em>жобаларым.</em>',workIntro:'Тәжірибелер, алгоритмдер және оқу интерфейстері. Үнемі жетілдіріліп отырады.',
     inProgress:'ТӘЖІРИБЕ',ongoing:'ӘЗІРЛЕНУДЕ',always:'ҮНЕМІ',project1Title:'Codeforces рейтингін болжау',project1Text:'Жарыс нәтижелерінің тарихы мен ерекшеліктері арқылы қатысушы рейтингісінің өсуін немесе төмендеуін болжауға арналған модель.',
     project2Title:'Оқу интерфейстері',project2Text:'Интерактивті оқу интерфейстері: қолайлы UX, бейімделетін дизайн және кері байланыс негізінде жетілдіру.',
@@ -118,48 +154,44 @@ navWork:'Жобалар',navJourney:'Жолым',navGuestbook:'Қонақ кіт
   }
 };
 
-// The 21 unique course codes below represent all 23 user-confirmed course records.
 const completedCourses = [
-  {code:'CSCI1102',group:'cs',labels:{en:'Discrete Structures',ru:'Дискретные структуры',kk:'Дискретті құрылымдар'},repeat:1},
-  {code:'CSCI2104',group:'cs',labels:{en:'Databases',ru:'Базы данных',kk:'Деректер базасы'},repeat:1},
-  {code:'CSCI2105',group:'cs',labels:{en:'Algorithms and Data Structures',ru:'Алгоритмы и структуры данных',kk:'Алгоритмдер және деректер құрылымдары'},repeat:1},
-  {code:'CSCI2106',group:'cs',labels:{en:'Object-Oriented Programming and Design',ru:'Объектно-ориентированное программирование и дизайн',kk:'Объектіге бағытталған бағдарламалау және жобалау'},repeat:1},
-  {code:'CSCI1103',group:'cs',labels:{en:'Programming Principles I',ru:'Принципы программирования I',kk:'Бағдарламалау негіздері I'},repeat:1},
-  {code:'CSCI1204',group:'cs',labels:{en:'Programming Principles II',ru:'Принципы программирования II',kk:'Бағдарламалау негіздері II'},repeat:1},
-  {code:'CSCI3114',group:'cs',labels:{en:'Operating Systems and Systems Programming',ru:'Операционные системы и системное программирование',kk:'Операциялық жүйелер және жүйелік бағдарламалау'},repeat:1},
-  {code:'INFT2205',group:'cs',labels:{en:'Web Development',ru:'Веб-разработка',kk:'Веб-әзірлеу'},repeat:1},
-  {code:'CSCI3237',group:'cs',labels:{en:'Introduction to Machine Learning',ru:'Введение в машинное обучение',kk:'Машиналық оқытуға кіріспе'},repeat:1},
-  {code:'INFT1101',group:'cs',labels:{en:'Information and Communication Technologies',ru:'Информационно-коммуникационные технологии',kk:'Ақпараттық-коммуникациялық технологиялар'},repeat:1},
-  {code:'MAT1245',group:'math',labels:{en:'Calculus I',ru:'Исчисление 1',kk:'Математикалық талдау I'},repeat:1},
-  {code:'MAT1246',group:'math',labels:{en:'Calculus II',ru:'Исчисление 2',kk:'Математикалық талдау II'},repeat:1},
-  {code:'MATH1203',group:'math',labels:{en:'Linear Algebra for Engineers',ru:'Линейная алгебра для инженеров',kk:'Инженерлерге арналған сызықтық алгебра'},repeat:1},
-  {code:'STAT2201',group:'math',labels:{en:'Statistics',ru:'Статистика',kk:'Статистика'},repeat:1},
-  {code:'FUN1105',group:'science',labels:{en:'Physics I',ru:'Физика I',kk:'Физика I'},repeat:1},
-  {code:'HUM1101',group:'general',labels:{en:'History of Kazakhstan',ru:'История Казахстана',kk:'Қазақстан тарихы'},repeat:1},
-  {code:'HUM1141',group:'general',labels:{en:'Social and Political Studies (Political Science, Sociology, Cultural Studies, Psychology)',ru:'Модуль социально-политических знаний (политология, социология, культурология, психология)',kk:'Әлеуметтік-саяси білім модулі (саясаттану, әлеуметтану, мәдениеттану, психология)'},repeat:1},
-  {code:'LAN1115',group:'general',labels:{en:'General Kazakh II (A2)',ru:'Общий казахский язык 2 (А2)',kk:'Жалпы қазақ тілі 2 (A2)'},repeat:1},
-  {code:'LAN1175',group:'general',labels:{en:'General Kazakh I (A1)',ru:'Общий казахский язык 1 (А1)',kk:'Жалпы қазақ тілі 1 (A1)'},repeat:1},
-  {code:'LAN1199',group:'general',labels:{en:'English — Advanced (C1)',ru:'Английский язык — высокий уровень (C1)',kk:'Ағылшын тілі — жоғары деңгей (C1)'},repeat:2},
-  {code:'PHE108',group:'science',labels:{en:'Physical Education',ru:'Физическая культура',kk:'Дене шынықтыру'},repeat:2},
+  {"code": "CSCI1102", "group": "cs", "labels": {"en": "Discrete Structures", "ru": "Дискретные структуры", "kk": "Дискретті құрылымдар"}, "repeat": 1},
+  {"code": "CSCI2104", "group": "cs", "labels": {"en": "Databases", "ru": "Базы данных", "kk": "Деректер базасы"}, "repeat": 1},
+  {"code": "CSCI2105", "group": "cs", "labels": {"en": "Algorithms and Data Structures", "ru": "Алгоритмы и структуры данных", "kk": "Алгоритмдер және деректер құрылымдары"}, "repeat": 1},
+  {"code": "CSCI2106", "group": "cs", "labels": {"en": "Object-Oriented Programming and Design", "ru": "Объектно-ориентированное программирование и дизайн", "kk": "Объектіге бағытталған бағдарламалау және жобалау"}, "repeat": 1},
+  {"code": "CSCI1103", "group": "cs", "labels": {"en": "Programming Principles I", "ru": "Принципы программирования I", "kk": "Бағдарламалау негіздері I"}, "repeat": 1},
+  {"code": "CSCI1204", "group": "cs", "labels": {"en": "Programming Principles II", "ru": "Принципы программирования II", "kk": "Бағдарламалау негіздері II"}, "repeat": 1},
+  {"code": "CSCI3114", "group": "cs", "labels": {"en": "Operating Systems and Systems Programming", "ru": "Операционные системы и системное программирование", "kk": "Операциялық жүйелер және жүйелік бағдарламалау"}, "repeat": 1},
+  {"code": "INFT2205", "group": "cs", "labels": {"en": "Web Development", "ru": "Веб-разработка", "kk": "Веб-әзірлеу"}, "repeat": 1},
+  {"code": "CSCI3237", "group": "cs", "labels": {"en": "Introduction to Machine Learning", "ru": "Введение в машинное обучение", "kk": "Машиналық оқытуға кіріспе"}, "repeat": 1},
+  {"code": "INFT1101", "group": "cs", "labels": {"en": "Information and Communication Technologies", "ru": "Информационно-коммуникационные технологии", "kk": "Ақпараттық-коммуникациялық технологиялар"}, "repeat": 1},
+  {"code": "MAT1245", "group": "math", "labels": {"en": "Calculus I", "ru": "Исчисление 1", "kk": "Математикалық талдау I"}, "repeat": 1},
+  {"code": "MAT1246", "group": "math", "labels": {"en": "Calculus II", "ru": "Исчисление 2", "kk": "Математикалық талдау II"}, "repeat": 1},
+  {"code": "MATH1203", "group": "math", "labels": {"en": "Linear Algebra for Engineers", "ru": "Линейная алгебра для инженеров", "kk": "Инженерлерге арналған сызықтық алгебра"}, "repeat": 1},
+  {"code": "STAT2201", "group": "math", "labels": {"en": "Statistics", "ru": "Статистика", "kk": "Статистика"}, "repeat": 1},
+  {"code": "FUN1105", "group": "science", "labels": {"en": "Physics I", "ru": "Физика I", "kk": "Физика I"}, "repeat": 1},
+  {"code": "HUM1101", "group": "general", "labels": {"en": "History of Kazakhstan", "ru": "История Казахстана", "kk": "Қазақстан тарихы"}, "repeat": 1},
+  {"code": "HUM1141", "group": "general", "labels": {"en": "Social and Political Studies (Political Science, Sociology, Cultural Studies, Psychology)", "ru": "Модуль социально-политических знаний (политология, социология, культурология, психология)", "kk": "Әлеуметтік-саяси білім модулі (саясаттану, әлеуметтану, мәдениеттану, психология)"}, "repeat": 1},
+  {"code": "LAN1115", "group": "general", "labels": {"en": "General Kazakh II (A2)", "ru": "Общий казахский язык 2 (А2)", "kk": "Жалпы қазақ тілі 2 (A2)"}, "repeat": 1},
+  {"code": "LAN1175", "group": "general", "labels": {"en": "General Kazakh I (A1)", "ru": "Общий казахский язык 1 (А1)", "kk": "Жалпы қазақ тілі 1 (A1)"}, "repeat": 1},
+  {"code": "LAN1199", "group": "general", "labels": {"en": "English — Advanced (C1)", "ru": "Английский язык — высокий уровень (C1)", "kk": "Ағылшын тілі — жоғары деңгей (C1)"}, "repeat": 2},
+  {"code": "PHE108", "group": "science", "labels": {"en": "Physical Education", "ru": "Физическая культура", "kk": "Дене шынықтыру"}, "repeat": 2},
 ];
 function renderCompletedCourses(){
-  const root = document.getElementById('completedCourseList');
-  if(!root)return;
-  root.replaceChildren();
-  const current = language==='cpp'?lastNormal:language;
-  for(const group of ['cs','math','science','general']){
-    const section=document.createElement('section');section.className='course-group';
-    const title=document.createElement('h3'); title.textContent=T({cs:'groupCs',math:'groupMath',science:'groupScience',general:'groupGeneral'}[group]);section.append(title);
-    const list=document.createElement('ul');
-    for(const course of completedCourses.filter(c=>c.group===group)){
-      const li=document.createElement('li');
-      const code=document.createElement('span');code.className='course-code';code.textContent=course.code;
-      const name=document.createElement('span');name.className='course-name';name.textContent=course.labels[current];
-      li.append(code,name);
-      if(course.repeat>1){const note=document.createElement('span');note.className='course-repeat';note.textContent=T('courseRepeated');li.append(note)}
-      list.append(li);
-    }section.append(list);root.append(section);
-  }
+ const root=document.getElementById('completedCourseList');if(!root)return;
+ root.replaceChildren();const current=language==='cpp'?'en':language;
+ for(const group of ['cs','math','science','general']){
+  const section=document.createElement('section');section.className='course-group';
+  const title=document.createElement('h3');title.textContent=T({cs:'groupCs',math:'groupMath',science:'groupScience',general:'groupGeneral'}[group]);section.append(title);
+  const list=document.createElement('ul');
+  for(const course of completedCourses.filter(c=>c.group===group)){
+   const li=document.createElement('li'),code=document.createElement('span'),name=document.createElement('span');
+   code.className='course-code';code.textContent=course.code;
+   name.className='course-name';name.textContent=course.labels[current];li.append(code,name);
+   if(course.repeat>1){const note=document.createElement('span');note.className='course-repeat';note.textContent=T('courseRepeated');li.append(note)}
+   list.append(li)
+  }section.append(list);root.append(section)
+ }
 }
 
 const $ = id => document.getElementById(id);
@@ -167,7 +199,7 @@ const storageKey = 'lev-lang-v1';
 let language = localStorage.getItem(storageKey) || 'en';
 if (!['en','ru','kk','cpp'].includes(language)) language = 'en';
 let lastNormal = 'en', session = {user:null,csrf:null,unread:0}, pendingCompose = null, modalMode = null, modalReturnFocus = null;
-function T(key) {return (dictionary[language === 'cpp' ? lastNormal : language] || dictionary.en)[key] || dictionary.en[key] || key;}
+function T(key) {return (dictionary[language === 'cpp' ? 'en' : language] || dictionary.en)[key] || dictionary.en[key] || key;}
 function h(raw) {return String(raw ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
 function setLanguage(value) {
   if (!['en','ru','kk','cpp'].includes(value)) return;
@@ -184,7 +216,7 @@ function setLanguage(value) {
   document.querySelectorAll('[data-i18n-aria-label]').forEach(el=>el.setAttribute('aria-label',T(el.dataset.i18nAriaLabel)));
   renderCompletedCourses();
   const feedEmpty=document.querySelector('#guestbookFeed .feed-empty');
-  if(feedEmpty) feedEmpty.textContent=T(feedEmpty.dataset.translationKey||'emptyPosts');
+  if(feedEmpty)feedEmpty.textContent=T(feedEmpty.dataset.translationKey||'emptyPosts');
   document.querySelector('.feed-head>span').textContent = T('guestbookPublicLabel');
   if (language === 'cpp') initIDE();
   updateAccountButton();
@@ -315,9 +347,9 @@ function showReplyForm(card,id){
   form.onsubmit=async e=>{e.preventDefault();submit.disabled=true;try{await request('reply','POST',{id,body:textarea.value});await refreshSession();loadDashboardMessages('inbox');}catch(err){feedback(err.message,true);submit.disabled=false;}};
 }
 const sourceFiles={
-  'lev.cpp':`// Lev Beloussov | still compiling a life\n#include <iostream>\n#include <string>\n#include <vector>\n\nclass LevBeloussov {\npublic:\n    std::string university = "KBTU";\n    std::string location = "Almaty";\n    std::string goal = "ML / NLP Engineer";\n\n    std::vector<std::string> interests = {\n        "Competitive programming",\n        "Machine learning",\n        "Building useful things"\n    };\n\n    void sayHello() const {\n        std::cout << "Hello, world! I'm Lev.";\n    }\n};\n\nint main() {\n    LevBeloussov lev;\n    lev.sayHello();\n    return 0;\n}`,
-  'achievements.cpp':`// Real achievements, no invented certificates.\n#include <vector>\n#include <string>\n\nstruct Result {\n    std::string event;\n    int place;\n};\n\nconst std::vector<Result> achievements = {\n    { "ICPC Kazakhstan Qualifier 2026", 2 },\n    { "ICPC Quarterfinal 2026", 4 }\n};\n\n// Practice is a feature, not a bug.`,
-  'projects.hpp':`#pragma once\n#include <string>\n#include <vector>\n\nstruct Project {\n    std::string name;\n    std::string status;\n};\n\nconst std::vector<Project> projects = {\n    { "Codeforces rating predictor", "experimental" },\n    { "Learning interfaces", "in progress" },\n    { "Competitive programming", "forever" }\n};`,
+  'lev.cpp':`// Lev Beloussov | C++ portfolio\n#include <iostream>\n#include <string>\n#include <vector>\n\nclass LevBeloussov {\npublic:\n    std::string university = "KBTU";\n    std::string location = "Almaty";\n    std::string goal = "ML / NLP Engineer";\n\n    std::vector<std::string> interests = {\n        "Competitive programming",\n        "Machine learning",\n        "Building useful things"\n    };\n\n    void sayHello() const {\n        std::cout << "Hello, world! I'm Lev.";\n    }\n};\n\nint main() {\n    LevBeloussov lev;\n    lev.sayHello();\n    return 0;\n}`,
+  'achievements.cpp':`// Real achievements, no invented certificates.\n#include <vector>\n#include <string>\n\nstruct Result {\n    std::string event;\n    int place;\n};\n\nconst std::vector<Result> achievements = {\n    { "ICPC Kazakhstan Qualifier 2026", 2 },\n    { "ICPC Quarterfinal 2026", 4 }\n};\n\n// Contest results and ongoing practice.`,
+  'projects.hpp':`#pragma once\n#include <string>\n#include <vector>\n\nstruct Project {\n    std::string name;\n    std::string status;\n};\n\nconst std::vector<Project> projects = {\n    { "Codeforces rating predictor", "experimental" },\n    { "Learning interfaces", "in progress" },\n    { "Competitive programming", "ongoing" }\n};`,
   'future.cpp':`#include <iostream>\n\nvoid careerRoadmap() {\n    while (true) {\n        learn("Machine Learning");\n        practice("NLP and engineering");\n        build("useful products");\n        // TODO: never stop being curious\n    }\n}`,
   'contact_me.cpp':`#include <iostream>\n\nint main() {\n    std::cout << "Want to chat?" << std::endl;\n    std::cout << "Type: contact" << std::endl;\n    std::cout << "Or: guestbook" << std::endl;\n    // Registration required to send messages.\n    // Reading is free for everyone.\n}`
 };
@@ -328,11 +360,11 @@ function colorize(source){
   while((match=regex.exec(source))){out+=h(source.slice(last,match.index));const val=match[0];let cls=val.startsWith('//')?'syntax-comment':val.startsWith('"')?'syntax-string':/^\d+$/.test(val)?'syntax-number':/^(LevBeloussov|Result|Project)$/.test(val)?'syntax-class':/^(main|sayHello|careerRoadmap|learn|practice|build)$/.test(val)?'syntax-func':'syntax-keyword';out+=`<span class="${cls}">${h(val)}</span>`;last=regex.lastIndex;}
   return out+h(source.slice(last));
 }
-function selectFile(name){if(!sourceFiles[name])return;ideCurrent=name;$('activeFileTab').textContent=name;$('ideBreadcrumb').textContent=name;$('ideCode').innerHTML=colorize(sourceFiles[name]);$('lineNumbers').textContent=sourceFiles[name].split('\n').map((_,i)=>i+1).join('\n');document.querySelectorAll('.ide-file').forEach(el=>el.classList.toggle('active',el.dataset.file===name));}
+function selectFile(name){if(!sourceFiles[name])return;ideCurrent=name;$('activeFileTab').textContent=name;$('ideBreadcrumb').textContent=name;$('ideCode').innerHTML=colorize(sourceFiles[name]);$('lineNumbers').textContent=sourceFiles[name].split('\n').map((_,i)=>i+1).join('\n');$('lineNumbers').style.whiteSpace='pre';document.querySelectorAll('.ide-file').forEach(el=>el.classList.toggle('active',el.dataset.file===name));}
 function initIDE(){if(!$('ideFiles').children.length){Object.keys(sourceFiles).forEach(name=>{const button=makeNote('button','ide-file',name);button.dataset.file=name;button.onclick=()=>selectFile(name);$('ideFiles').append(button);});}selectFile(ideCurrent);}
 function terminalLog(command,text){const out=$('terminalOutput');out.append(makeNote('div','cmd',`lev@kbtu:~$ ${command}`));if(text){for(const line of String(text).split('\n'))out.append(makeNote('div','',line));}out.scrollTop=out.scrollHeight;}
 function executeCommand(value){const cmd=value.trim().toLowerCase();if(!cmd)return;
-  const commands={help:'Commands: help, whoami, ls, projects, achievements, skills, contact, guestbook, run, clear, sudo',whoami:'Lev Beloussov · KBTU · algorithms, software & ML',ls:Object.keys(sourceFiles).join('   '),projects:'Codeforces Rating Predictor\nLearning Interfaces\nCompetitive Programming',achievements:'ICPC Kazakhstan Qualifier 2026 — 2nd\nICPC Quarterfinal 2026 — 4th',skills:'C++  Python  Algorithms  Web  ML (learning)',run:'Hello, world! I\'m Lev.\nProcess exited with code 0.',sudo:'Nice try. Root privileges denied by Lev.'};
+  const commands={help:'Commands: help, whoami, ls, projects, achievements, skills, contact, guestbook, run, clear, sudo',whoami:'Lev Beloussov · KBTU · algorithms, software & ML',ls:Object.keys(sourceFiles).join('   '),projects:'Codeforces Rating Predictor\nLearning Interfaces\nCompetitive Programming',achievements:'ICPC Kazakhstan Qualifier 2026 — 2nd\nICPC Quarterfinal 2026 — 4th',skills:'C++  Python  Algorithms  Web  ML (learning)',run:'Hello, world! I\'m Lev.\nProcess exited with code 0.',sudo:'Administrative commands are not supported in this demo.'};
   if(cmd==='clear'){$('terminalOutput').replaceChildren();return;}
   if(cmd==='contact'){terminalLog(cmd,'Opening private message…');openCompose('private');return;}
   if(cmd==='guestbook'){terminalLog(cmd,'Opening public guestbook composer…');openCompose('public');return;}

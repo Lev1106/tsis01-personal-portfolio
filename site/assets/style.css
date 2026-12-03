@@ -17,10 +17,19 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .policy-page{display:block;min-height:100vh;padding:10px}.policy-card{margin:6vh auto;max-width:780px}.policy-title{font-size:clamp(34px,5vw,44px);letter-spacing:-.06em}.policy-card h2{font-size:23px;letter-spacing:-.03em;margin-top:30px}.policy-card p{color:#617064}.policy-card .eyebrow{color:#828b82}.policy-lang{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 30px;font-size:12px}.policy-lang a[aria-current=page]{font-weight:700;text-decoration:underline}
 
-/* Decorative hero rings must not widen tablet viewports. */
+/* Hero portrait — original photograph, framed consistently with the portfolio. */
+.hero-photo{position:relative;z-index:2;display:flex;flex-direction:column;box-sizing:border-box;width:304px;height:402px;margin:0;padding:9px;background:#f9fbf7;border:1px solid #cdd7c7;border-radius:20px;box-shadow:22px 25px 0 #bacdaa,0 32px 56px rgba(26,40,26,.2);transform:rotate(-4deg)}
+.hero-photo img{display:block;min-height:0;flex:1;width:100%;object-fit:cover;object-position:50% 22%;border-radius:12px 12px 7px 7px;background:#dde4d8}
+.hero-photo figcaption{height:40px;display:flex;flex:none;align-items:center;gap:9px;padding:0 9px;color:#34453c;font:600 10px var(--mono);letter-spacing:.025em;white-space:nowrap}
+.hero-photo .visual-led{flex:none}.photo-location{margin-left:auto;font-weight:400;color:#829180}
+@media(max-width:1070px){.hero-photo{width:266px;height:352px}}
+@media(max-width:760px){.hero-photo{width:234px;height:294px;padding:7px}.hero-photo figcaption{height:35px;font-size:9px}.hero-photo .photo-location{display:none}}
+
+/* TSIS #01 responsive ornament overflow fix: prevent decorative hero rings from widening the viewport. */
 .hero{overflow-x:clip}
 
-/* Compact, accessible academic record added for TSIS #01. */
+/* TSIS completed curriculum presentation. */
+
 .education{padding-top:var(--space-section,80px)}
 .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.2rem}
 .education-feature{padding:1.7rem;background:var(--card-bg,#f5f6f1);border:1px solid rgba(20,30,25,.12);border-radius:14px}
@@ -42,12 +51,8 @@
 .course-code{opacity:.72}.course-name{overflow-wrap:anywhere}.course-repeat{grid-column:2;font-size:.72rem;opacity:.65}
 @media(max-width:720px){.education-grid,.course-groups{grid-template-columns:1fr}.education-feature{padding:1.2rem}.course-details summary{align-items:flex-start;flex-direction:column}.course-groups{padding:0 1rem 1.2rem}}
 
-/* Live-site portrait presentation; uses the existing image hosted under the owner's InfinityFree account. */
-.hero-photo{position:relative;z-index:2;display:flex;flex-direction:column;box-sizing:border-box;width:304px;height:402px;margin:0;padding:9px;background:#f9fbf7;border:1px solid #cdd7c7;border-radius:20px;box-shadow:22px 25px 0 #bacdaa,0 32px 56px rgba(26,40,26,.2);transform:rotate(-4deg)}
-.hero-photo img{display:block;min-height:0;flex:1;width:100%;object-fit:cover;object-position:50% 22%;border-radius:12px 12px 7px 7px;background:#dde4d8}
-.hero-photo figcaption{height:40px;display:flex;flex:none;align-items:center;gap:9px;padding:0 9px;color:#34453c;font:600 10px var(--mono);letter-spacing:.025em;white-space:nowrap}
-.hero-photo .visual-led{flex:none}.photo-location{margin-left:auto;font-weight:400;color:#829180}
-@media(max-width:1070px){.hero-photo{width:266px;height:352px}}
-@media(max-width:760px){.hero-photo{width:234px;height:294px;padding:7px}.hero-photo figcaption{height:35px;font-size:9px}.hero-photo .photo-location{display:none}}
+/* Prevent the longest Kazakh hero headline from extending beyond a narrow viewport. */
 #hero-title{overflow-wrap:anywhere;word-break:break-word}
+
+/* Keep all language variants within the visual viewport, including Kazakh. */
 html,body{max-width:100%;overflow-x:hidden}

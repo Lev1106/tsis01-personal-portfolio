@@ -13,5 +13,8 @@ check('Each language contains major public and account content',()=>{for(const l
 check('Kazakh text contains real Kazakh letters',()=>assert.ok(/[әіңғүұқөһ]/i.test(JSON.stringify(dictionary.kk))));
 check('C++ mode has 5 source files and terminal command implementation',()=>{const sourceBlock=source.split('const sourceFiles=')[1].split('let ideCurrent=')[0];for(const name of ['lev.cpp','achievements.cpp','projects.hpp','future.cpp','contact_me.cpp'])assert.ok(sourceBlock.includes(`'${name}'`));assert.ok(source.includes("cmd==='guestbook'"));assert.ok(source.includes("cmd==='contact'"));});
 check('Live user content rendered with textContent',()=>{assert.ok(source.includes("makeNote('p','',m.body)"));assert.ok(source.includes('textContent=text'));});
+check('C++ always uses English dictionary and course names',()=>{assert.ok(source.includes("language === 'cpp' ? 'en' : language"));assert.ok(source.includes("language==='cpp'?'en':language"));});
+check('C++ line numbers preserve newlines',()=>assert.ok(source.includes("$('lineNumbers').style.whiteSpace='pre'")));
+check('Previous school is localized in EN/RU/KK',()=>{for(const lang of ['en','ru','kk'])assert.match(dictionary[lang].educationSchool,/165/);});
 for(const [label,result,err] of tests)console.log(`${result} ${label}${err?' :: '+err:''}`);
 if(tests.some(x=>x[1]!=='PASS'))process.exit(1);

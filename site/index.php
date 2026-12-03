@@ -12,7 +12,7 @@
   <title>Lev Beloussov — Developer & Competitive Programmer</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=20261128-3">
-  <script src="assets/app.js?v=20261128-3" defer></script>
+  <script src="assets/app.js?v=2dc3ab657c04" defer></script>
 </head>
 <body>
   <div class="page-noise" aria-hidden="true"></div>
@@ -46,7 +46,7 @@
       </div>
       <div class="hero-visual" aria-label="Portrait photograph of Lev Beloussov">
         <div class="hero-orbit hero-orbit-1" aria-hidden="true"></div><div class="hero-orbit hero-orbit-2" aria-hidden="true"></div>
-        <figure class="hero-photo"><img src="https://lev1106.infinityfree.me/assets/lev-photo.webp" alt="Lev Beloussov standing beside a colorful painting" width="900" height="1393" decoding="async" fetchpriority="high"><figcaption><span class="visual-led" aria-hidden="true"></span> LEV BELOUSSOV <span class="photo-location">/ ALMATY</span></figcaption></figure>
+        <figure class="hero-photo"><img src="assets/lev-photo.webp" alt="Lev Beloussov standing beside a colorful painting" width="800" height="1250" decoding="async" fetchpriority="high"><figcaption><span class="visual-led" aria-hidden="true"></span> LEV BELOUSSOV <span class="photo-location">/ ALMATY</span></figcaption></figure>
         <div class="float-chip float-top">&lt;/&gt; <span>create()</span></div><div class="float-chip float-bottom"><span class="chip-sun">✳</span> iterate()</div>
       </div>
     </section>
@@ -69,7 +69,6 @@
       </div>
       <details class="course-details"><summary><span data-i18n="coursesTitle">Completed courses</span><span class="course-count" data-i18n="coursesCount">21 unique courses · 23 entries across semesters</span></summary><p class="course-info" data-i18n="coursesNote">Grouped by subject; repeated Physical Education and Advanced English are marked as two entries. No grades or personal identifiers are published.</p><div class="course-groups" id="completedCourseList"></div></details>
     </section>
-
     <section class="section-wrap content-section work" id="work" aria-labelledby="work-title">
       <div class="section-heading section-heading-row"><div><p class="overline"><span>03 /</span> <span data-i18n="workLabel">SELECTED WORK</span></p><h2 id="work-title" data-i18n-html="workTitle">Things I <em>build.</em></h2></div><p class="muted-copy section-intro" data-i18n="workIntro">Experiments, competition tools and interface engineering. Still evolving, always intentional.</p></div>
       <div class="projects">
@@ -88,16 +87,16 @@
 
   <main id="cppSite" class="cpp-shell" hidden>
     <div class="ide-window">
-      <div class="ide-titlebar"><div class="ide-dots"><i></i><i></i><i></i></div><span>lev-workspace — Visual Studio Code (probably)</span><div class="ide-title-actions">C++ 20</div></div>
+      <div class="ide-titlebar"><div class="ide-dots"><i></i><i></i><i></i></div><span>lev-workspace — C++ portfolio</span><div class="ide-title-actions">C++ 20</div></div>
       <div class="ide-layout">
         <aside class="ide-explorer"><span class="explorer-caption">EXPLORER</span><strong>▾ LEV-WORKSPACE</strong><div id="ideFiles"></div><div class="explorer-help"><span>▧</span><span data-i18n="ideHelp">Try the terminal below.</span></div></aside>
         <div class="ide-main"><div class="ide-tabs"><span id="activeFileTab">lev.cpp</span><span class="ide-modified">●</span></div><div class="ide-breadcrumb">lev-workspace <span>›</span> <span id="ideBreadcrumb">lev.cpp</span></div><div class="ide-code-row"><div id="lineNumbers" class="line-numbers" aria-hidden="true"></div><pre id="ideCode" class="ide-code" aria-label="C++ source code"></pre></div><div class="ide-terminal"><div class="terminal-header"><span>TERMINAL</span><span class="terminal-label">bash — lev.dev</span></div><div class="terminal-scroll" id="terminalOutput" aria-live="polite"><div>Welcome to lev-workspace. Type <strong>help</strong> to see commands.</div></div><form class="terminal-input-row" id="terminalForm"><label for="terminalInput">lev@kbtu:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" aria-label="Terminal command" placeholder="help"></form></div></div>
-      </div><div class="ide-status"><span>● No errors, only features</span><span>UTF-8 &nbsp; C++ &nbsp; BUILD: OK</span></div>
+      </div><div class="ide-status"><span>● Portfolio workspace</span><span>UTF-8 &nbsp; C++20 &nbsp; Portfolio</span></div>
     </div>
     <div class="cpp-action-row"><button class="btn btn-primary" id="cppRun" type="button">▶ Run lev.cpp</button><button class="btn btn-outline" id="cppContact" type="button">✉ contact_me()</button><button class="btn btn-outline" id="cppBack" type="button">← Back to English</button></div>
   </main>
 
-  <footer class="footer"><div class="section-wrap footer-inner"><div><strong>Lev Beloussov<span class="orange-dot">.</span></strong><p data-i18n="footerLine">Projects · Programming · Machine Learning</p></div><div class="footer-right"><span>© <span id="year">2026</span> LEV BELOUSSOV</span><a href="privacy.php" data-i18n="privacyLink">Privacy</a><a href="#top" data-i18n="backToTop">Back to top ↑</a></div></div></footer>
+  <footer class="footer"><div class="section-wrap footer-inner"><div><strong>Lev Beloussov<span class="orange-dot">.</span></strong><p data-i18n="footerLine">Personal portfolio · Projects · Contact</p></div><div class="footer-right"><span>© <span id="year">2026</span> LEV BELOUSSOV</span><a href="privacy.php" data-i18n="privacyLink">Privacy</a><a href="#top" data-i18n="backToTop">Back to top ↑</a></div></div></footer>
 
   <div class="modal-backdrop" id="modalBackdrop" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button type="button" class="modal-close" id="closeModal" aria-label="Close dialog">×</button><p class="overline" id="modalEyebrow">LEV / CONNECT</p><h2 id="modalTitle">Welcome back</h2><p class="modal-description" id="modalDescription"></p><div id="modalBody"></div><div class="modal-feedback" id="modalFeedback" role="status" aria-live="polite"></div></div></div>
 </body></html>
