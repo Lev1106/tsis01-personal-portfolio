@@ -74,3 +74,5 @@ The required five-item submission is prepared: `01_Report.pdf` (exported from th
 ## Final release (3 December 2026)
 
 The archived public front end matches the live HTML, JavaScript and CSS verified on 3 December. The C++ mode consistently uses English and preserves vertical editor line numbers. See `tests/FINAL_RELEASE_CHECKS.md` and `evidence/` for the final verification. The server-side configuration and real credentials are intentionally excluded.
+
+The original seven-commit project snapshot is preserved by the `tsis01-first-usable` Git tag. The original implementation exchange is included in the separate AI evidence PDF. The final source archive also has a private remote at https://github.com/Lev1106/tsis01-personal-portfolio.
