@@ -10,7 +10,7 @@ Audience: recruiters, fellow students, teachers, engineers, friends, and anyone 
 Primary goals: (1) find out who Lev is; (2) explore projects and verifiable achievements; (3) understand future direction; (4) communicate through public or private messages.
 
 ## Project scope
-**In:** about, KBTU educational programme 6B06102, 21 distinct completed courses (23 entries including repeated PHE108/LAN1199), general secondary-school education without naming the school, ICPC competitions, projects, career plans, three languages, bonus C++ IDE mode, responsiveness, optional registration/login, public guestbook, private inbox, admin replies and moderation.
+**In:** about, KBTU educational programme 6B06102, 21 distinct completed courses (23 entries including repeated PHE108/LAN1199), owner-approved previous school (Lyceum No. 165), ICPC competitions, projects, career plans, three languages, bonus C++ IDE mode, responsiveness, optional registration/login, public guestbook, private inbox, admin replies and moderation.
 **Out:** commercial services, payment processing, file uploads, end-to-end encrypted messaging, full social network, real C++ execution, registration requirement for reading, automated password recovery, public phone/address or grade display.
 
 ## Constraints

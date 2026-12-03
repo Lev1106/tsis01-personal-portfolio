@@ -9,11 +9,11 @@
 | ICPC competition results | ✓ | ✓ | ✓ | Author-provided information; verify before public launch |
 | Experimental ML project | ✓ | ✓ | ✓ | Author-provided project summary; no claim of deployed accuracy |
 | Learning interface work | ✓ | ✓ | ✓ | Generalized description; no proprietary materials |
-| Owner portrait | Language neutral | Language neutral | Language neutral | Author-approved real portrait, served from the public InfinityFree portfolio |
+| Owner portrait | Language neutral | Language neutral | Language neutral | Author-approved real portrait, served from the portfolio and included in the release archive |
 | Icons and decoration | Language neutral | Language neutral | Language neutral | Original CSS/SVG, text and geometric motifs |
 | Visitor messages | As submitted | As submitted | As submitted | Guestbook poster owns text; displayed only on intended visibility |
 
-Previous high school: secondary-school education is stated. Exact institution is not published, because it has not been supplied or approved for publication.
+Previous high school: the owner approved the publication of Lyceum No. 165. It appears in all three ordinary language modes.
 
 ## Personal information categories
 - **Public:** name (Lev Beloussov), KBTU affiliation, broad CS interests, programming achievements voluntarily selected by owner, city (Almaty), hobbies and professional direction.

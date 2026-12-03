@@ -99,10 +99,10 @@ MySQL stores users, password hashes, message visibility and replies. PHP session
 **Benefit:** Anyone can read the portfolio, and the site demonstrates server authorization and messaging functionality.
 **Trade-off:** More data is stored and requires moderation, rate limits, privacy disclosures and database backup.
 
-## Decision 4: Avoid image dependencies
+## Decision 4: Use original artwork and an approved portrait
 
-**Benefit:** Original CSS artwork and local SVG load quickly and avoid copyright issues.
-**Trade-off:** Visual design needs more styling code and doesn't show personal portraits.
+**Benefit:** Original CSS artwork, local SVG and the approved owner portrait avoid unnecessary third-party image dependencies.
+**Trade-off:** The layout and image dimensions require responsive verification; the portrait is an owner-approved asset.
 
 ## Reuse and licenses
 
