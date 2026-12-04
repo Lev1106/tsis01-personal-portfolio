@@ -6,18 +6,18 @@ The public site is live at https://lev1106.infinityfree.me/ with all mandatory l
 
 The attached source archive includes meaningful Git history, requirements, design/UML source, privacy assessment, tested implementation, and test results. The standalone `04_Demo.txt` contains the final Git code-revision SHA, public URL and scope limitations.
 
-The standalone `03_AI_Evidence.pdf` contains six prompt/response exchanges and individual evaluations. It is submitted separately from the source repository, as required.
+The standalone `03_AI_Evidence.pdf` contains six edited English prompt/response exchanges and individual evaluations. It is submitted separately from the source repository, as required.
 
 The updated assignment specifies four submission components: `01_Report.pdf`, `02_Source` or a repository link, `03_AI_Evidence.pdf`, and `04_Demo.txt`. The report is exported from the editable Google Docs source and finalized in `01_Report.pdf` with current release evidence.
 
 
 ## Instructor checklist / final release
 
-Required submission files: `01_Report.pdf` (PDF export of the editable Google Docs report), `02_Source` (ZIP archive of the complete Git repository and editable Mermaid diagrams, with README/AGENTS), `03_AI_Evidence.pdf` (six complete exchanges and evaluations) and `04_Demo.txt` (HTTPS URL, final commit and limitations). The five teacher supervision checkpoints are represented by requirements, design, prototype, quality evidence and launch documentation. A manual visitor report from one independent peer is recorded anonymously in `tests/TEST_RESULTS.md`.
+Required submission files: `01_Report.pdf` (PDF export of the editable Google Docs report), `02_Source` (ZIP archive of the complete Git repository and editable Mermaid diagrams, with README/AGENTS), `03_AI_Evidence.pdf` (six edited English exchanges and evaluations) and `04_Demo.txt` (HTTPS URL, final commit and limitations). The five teacher supervision checkpoints are represented by requirements, design, prototype, quality evidence and launch documentation. A manual visitor report from one independent peer is recorded anonymously in `tests/TEST_RESULTS.md`.
 
 ## Launch and limitations
 
-Site: https://lev1106.infinityfree.me/ (InfinityFree free hosting). Initial launch: 28 November 2026; final hosted verification: 4 December 2026. Known limits: free hosting quotas, no automated recovery/email verification or push notifications, moderated public posts and simulated C++ execution. Ten actual live screenshots appear in evidence/ and Appendix A of 01_Report.pdf. The release tag is tsis01-final-20261204-submission; live JavaScript version is 543de69bddba. See tests/FINAL_RELEASE_CHECKS.md and 04_Demo.txt for verification and the archive commit.
+Site: https://lev1106.infinityfree.me/ (InfinityFree free hosting). Initial launch: 28 November 2026; final hosted verification: 4 December 2026. Known limits: free hosting quotas, no automated recovery/email verification or push notifications, moderated public posts and simulated C++ execution. Ten actual live screenshots appear in evidence/ and Appendix A of 01_Report.pdf. The release tag is tsis01-final-20261204-clean; live JavaScript version is 543de69bddba. See tests/FINAL_RELEASE_CHECKS.md and 04_Demo.txt for verification and the archive commit.
 
 ## Student reflection (496 words)
 
@@ -35,8 +35,8 @@ The main result is a published multilingual portfolio with original content, a r
 
 ## Original AI interaction and first usable output
 
-The initial requirements and implementation exchanges of 27 November 2026 are presented in professional English in 03_AI_Evidence.pdf; the embedded transcript preserves the exact original prompts and complete original responses. The first delivered project was described as a seven-commit archive; the corresponding retained seven-commit source tree is available under Git tag `tsis01-first-usable` (c2c503949f9d1ba25558fd2df7dd73f7a2f42d43). Open site/preview.html at that revision to inspect the first version. The Git archive and private remote preserve this historical version.
+The initial requirements and implementation exchanges of 27 November 2026 are presented in edited professional English in 03_AI_Evidence.pdf. The first delivered project was described as a seven-commit archive; the corresponding retained seven-commit source tree is available under Git tag `tsis01-first-usable` (c2c503949f9d1ba25558fd2df7dd73f7a2f42d43). Open site/preview.html at that revision to inspect the first version. The Git archive and private remote preserve this historical version.
 
 Repository: https://github.com/Lev1106/tsis01-personal-portfolio
 
-Final localization release (4 December 2026): the hosted metadata, API feedback and privacy navigation support the three required languages. The complete local suite passed 50/50 checks; the public browser passed 16 layout checks. Release tag: tsis01-final-20261204-submission.
+Final localization release (4 December 2026): the hosted metadata, API feedback and privacy navigation support the three required languages. The complete local suite passed 50/50 checks; the public browser passed 16 layout checks. Release tag: tsis01-final-20261204-clean.

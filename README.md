@@ -77,4 +77,4 @@ The archived public front end matches the live HTML, JavaScript and CSS verified
 
 The original seven-commit project snapshot is preserved by the `tsis01-first-usable` Git tag. The original implementation exchange is included in the separate AI evidence PDF. The final source archive also has a private remote at https://github.com/Lev1106/tsis01-personal-portfolio.
 
-Final localization release (4 December 2026): the hosted metadata, API feedback and privacy navigation support the three required languages. The complete local suite passed 50/50 checks; the public browser passed 16 layout checks. Release tag: tsis01-final-20261204-submission.
+Final localization release (4 December 2026): the hosted metadata, API feedback and privacy navigation support the three required languages. The complete local suite passed 50/50 checks; the public browser passed 16 layout checks. Release tag: tsis01-final-20261204-clean.
