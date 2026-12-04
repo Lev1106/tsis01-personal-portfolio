@@ -16,5 +16,8 @@ check('Live user content rendered with textContent',()=>{assert.ok(source.includ
 check('C++ always uses English dictionary and course names',()=>{assert.ok(source.includes("language === 'cpp' ? 'en' : language"));assert.ok(source.includes("language==='cpp'?'en':language"));});
 check('C++ line numbers preserve newlines',()=>assert.ok(source.includes("$('lineNumbers').style.whiteSpace='pre'")));
 check('Previous school is localized in EN/RU/KK',()=>{for(const lang of ['en','ru','kk'])assert.match(dictionary[lang].educationSchool,/165/);});
+check('Localized page metadata and accessibility labels',()=>{for(const key of ['metaTitle','metaDescription','menuLabel','portraitAlt','closeLabel'])for(const lang of ['ru','kk'])assert.notEqual(dictionary[lang][key],dictionary.en[key]);assert.ok(source.includes("document.title = T('metaTitle')"));});
+check('Every API failure has three-language UI wording',()=>{const keys=Function(portion+';return apiErrorKeys;')();const server=fs.readFileSync('site/api.php','utf8')+fs.readFileSync('site/inc/core.php','utf8');for(const m of server.matchAll(/fail\('([^']+)'/g)){assert.ok(keys[m[1]],m[1]);for(const lang of ['en','ru','kk'])assert.ok(dictionary[lang][keys[m[1]]]);}});
+check('Privacy notice contains localized metadata and no publication placeholder',()=>{const p=fs.readFileSync('site/privacy.php','utf8');assert.ok(p.includes('name="description"'));assert.ok(!p.includes('Before final deployment'));assert.ok(p.includes('index.php?lang='));});
 for(const [label,result,err] of tests)console.log(`${result} ${label}${err?' :: '+err:''}`);
 if(tests.some(x=>x[1]!=='PASS'))process.exit(1);

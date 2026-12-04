@@ -194,9 +194,16 @@ function renderCompletedCourses(){
  }
 }
 
+
+// Localized interface metadata, accessibility labels and server messages.
+Object.assign(dictionary.en, {"metaTitle": "Lev Beloussov — Developer and Competitive Programmer", "metaDescription": "Portfolio of a KBTU Computer Systems and Software student: competitive programming, machine learning, projects and contact.", "heroLead": "My interests include competitive programming, software interfaces and machine learning. I develop projects while building practical engineering skills.", "brandLabel": "Lev Beloussov home", "navigationLabel": "Primary navigation", "menuLabel": "Toggle navigation", "portraitLabel": "Portrait of Lev Beloussov", "portraitAlt": "Lev Beloussov standing beside a painting", "interestsLabel": "Areas of interest", "tickerCP": "COMPETITIVE PROGRAMMING", "tickerML": "MACHINE LEARNING", "tickerSE": "SOFTWARE ENGINEERING", "tickerAlgorithms": "ALGORITHMS", "closeLabel": "Close dialog", "invalidRequired": "Please complete this field.", "invalidPattern": "Please enter a value in the requested format.", "invalidLength": "Please check the permitted length.", "invalidOther": "Please check this value.", "nowLabel": "NOW", "nextLabel": "NEXT", "interestTag": "Machine Learning", "cityTag": "ALMATY", "skillsTag": "CS · ALGORITHMS · ML", "modalLabel": "CONTACT", "factMindset": "Approach", "factApproach": "Continuous learning", "guestbookLoadError": "The guestbook is temporarily unavailable. Please try again later.", "sessionError": "The account service is temporarily unavailable. Please try again later.", "apiError0": "Unknown endpoint.", "apiError1": "Method not allowed.", "apiError2": "Invalid request.", "apiError3": "Nickname must contain 3–24 Latin letters, numbers or _.", "apiError4": "Please enter valid first and last names.", "apiError5": "Password must be 12–72 characters.", "apiError6": "Nickname already in use.", "apiError7": "Temporarily locked. Try again later.", "apiError8": "Invalid nickname or password.", "apiError9": "Select the message type.", "apiError10": "Write 10–800 characters.", "apiError11": "Please wait 25 seconds between messages.", "apiError12": "Invalid moderation request.", "apiError13": "Reply must be 10–800 characters.", "apiError14": "Message not found.", "apiError15": "Invalid message ID.", "apiError16": "Database connection or query failed. Contact the site owner.", "apiError17": "The site is not configured or temporarily unavailable.", "apiError18": "Security token expired. Refresh and retry.", "apiError19": "Request is too large.", "apiError20": "Invalid JSON.", "apiError21": "Please log in first.", "apiError22": "Forbidden.", "apiError23": "Too many attempts. Try again later."});
+Object.assign(dictionary.ru, {"metaTitle": "Лев Белоусов — разработчик и спортивный программист", "metaDescription": "Портфолио студента ВТиПО КБТУ: спортивное программирование, машинное обучение, проекты и контакты.", "heroLead": "Мои интересы — спортивное программирование, разработка интерфейсов и машинное обучение. Работаю над проектами и развиваю практические инженерные навыки.", "brandLabel": "Главная страница Льва Белоусова", "navigationLabel": "Основная навигация", "menuLabel": "Открыть или закрыть меню", "portraitLabel": "Портрет Льва Белоусова", "portraitAlt": "Лев Белоусов рядом с картиной", "interestsLabel": "Области интересов", "tickerCP": "СПОРТИВНОЕ ПРОГРАММИРОВАНИЕ", "tickerML": "МАШИННОЕ ОБУЧЕНИЕ", "tickerSE": "ПРОГРАММНАЯ ИНЖЕНЕРИЯ", "tickerAlgorithms": "АЛГОРИТМЫ", "closeLabel": "Закрыть окно", "invalidRequired": "Заполните это поле.", "invalidPattern": "Введите значение в указанном формате.", "invalidLength": "Проверьте допустимую длину.", "invalidOther": "Проверьте введённое значение.", "nowLabel": "СЕЙЧАС", "nextLabel": "ДАЛЕЕ", "interestTag": "Машинное обучение", "cityTag": "АЛМАТЫ", "skillsTag": "ИНФОРМАТИКА · АЛГОРИТМЫ · ML", "modalLabel": "СВЯЗЬ", "factMindset": "Подход", "factApproach": "Непрерывное обучение", "guestbookLoadError": "Гостевая книга временно недоступна. Повторите попытку позже.", "sessionError": "Сервис аккаунтов временно недоступен. Повторите попытку позже.", "apiError0": "Неизвестный запрос.", "apiError1": "Метод запроса не разрешён.", "apiError2": "Некорректный запрос.", "apiError3": "Никнейм должен содержать 3–24 латинские буквы, цифры или _.", "apiError4": "Введите корректные имя и фамилию.", "apiError5": "Пароль должен содержать 12–72 символа.", "apiError6": "Этот никнейм уже занят.", "apiError7": "Вход временно заблокирован. Повторите попытку позже.", "apiError8": "Неверный никнейм или пароль.", "apiError9": "Выберите тип сообщения.", "apiError10": "Введите от 10 до 800 символов.", "apiError11": "Между сообщениями должно пройти 25 секунд.", "apiError12": "Некорректный запрос модерации.", "apiError13": "Ответ должен содержать 10–800 символов.", "apiError14": "Сообщение не найдено.", "apiError15": "Некорректный идентификатор сообщения.", "apiError16": "Сервис временно недоступен. Повторите попытку позже.", "apiError17": "Сайт временно недоступен.", "apiError18": "Срок действия токена безопасности истёк. Обновите страницу и повторите попытку.", "apiError19": "Слишком большой запрос.", "apiError20": "Некорректный формат запроса.", "apiError21": "Сначала войдите в аккаунт.", "apiError22": "Доступ запрещён.", "apiError23": "Слишком много попыток. Повторите позже."});
+Object.assign(dictionary.kk, {"metaTitle": "Лев Белоусов — бағдарламалық жасақтама әзірлеушісі және спорттық бағдарламалаушы", "metaDescription": "ҚБТУ студентінің портфолиосы: спорттық бағдарламалау, машиналық оқыту, жобалар және байланыс.", "heroLead": "Қызығушылықтарым — спорттық бағдарламалау, интерфейстер әзірлеу және машиналық оқыту. Жобалар жасап, практикалық инженерлік дағдыларымды дамытамын.", "brandLabel": "Лев Белоусовтың басты беті", "navigationLabel": "Негізгі навигация", "menuLabel": "Мәзірді ашу немесе жабу", "portraitLabel": "Лев Белоусовтың портреті", "portraitAlt": "Лев Белоусов картина жанында тұр", "interestsLabel": "Қызығушылық салалары", "tickerCP": "СПОРТТЫҚ БАҒДАРЛАМАЛАУ", "tickerML": "МАШИНАЛЫҚ ОҚЫТУ", "tickerSE": "БАҒДАРЛАМАЛЫҚ ИНЖЕНЕРИЯ", "tickerAlgorithms": "АЛГОРИТМДЕР", "closeLabel": "Терезені жабу", "invalidRequired": "Осы өрісті толтырыңыз.", "invalidPattern": "Мәнді көрсетілген пішімде енгізіңіз.", "invalidLength": "Рұқсат етілген ұзындықты тексеріңіз.", "invalidOther": "Енгізілген мәнді тексеріңіз.", "nowLabel": "ҚАЗІР", "nextLabel": "КЕЛЕСІ", "interestTag": "Машиналық оқыту", "cityTag": "АЛМАТЫ", "skillsTag": "ИНФОРМАТИКА · АЛГОРИТМДЕР · ML", "modalLabel": "БАЙЛАНЫС", "factMindset": "Тәсіл", "factApproach": "Үздіксіз оқу", "guestbookLoadError": "Қонақ кітабы уақытша қолжетімсіз. Кейінірек қайталап көріңіз.", "sessionError": "Аккаунт қызметі уақытша қолжетімсіз. Кейінірек қайталап көріңіз.", "apiError0": "Белгісіз сұрау.", "apiError1": "Сұрау әдісіне рұқсат жоқ.", "apiError2": "Жарамсыз сұрау.", "apiError3": "Лақап ат 3–24 латын әрпінен, саннан немесе _ таңбасынан тұруы керек.", "apiError4": "Аты-жөніңізді дұрыс енгізіңіз.", "apiError5": "Құпиясөз 12–72 таңбадан тұруы керек.", "apiError6": "Бұл лақап ат бос емес.", "apiError7": "Кіру уақытша бұғатталған. Кейінірек қайталап көріңіз.", "apiError8": "Лақап ат немесе құпиясөз қате.", "apiError9": "Хабарлама түрін таңдаңыз.", "apiError10": "10–800 таңба енгізіңіз.", "apiError11": "Хабарламалар арасында 25 секунд күтіңіз.", "apiError12": "Модерация сұрауы жарамсыз.", "apiError13": "Жауап 10–800 таңбадан тұруы керек.", "apiError14": "Хабарлама табылмады.", "apiError15": "Хабарлама идентификаторы жарамсыз.", "apiError16": "Қызмет уақытша қолжетімсіз. Кейінірек қайталап көріңіз.", "apiError17": "Сайт уақытша қолжетімсіз.", "apiError18": "Қауіпсіздік токенінің мерзімі аяқталды. Бетті жаңартып, қайталап көріңіз.", "apiError19": "Сұрау көлемі тым үлкен.", "apiError20": "Сұрау пішімі жарамсыз.", "apiError21": "Алдымен аккаунтқа кіріңіз.", "apiError22": "Қолжетімділікке тыйым салынған.", "apiError23": "Әрекет саны тым көп. Кейінірек қайталап көріңіз."});
+const apiErrorKeys = {"Unknown endpoint.": "apiError0", "Method not allowed.": "apiError1", "Invalid request.": "apiError2", "Nickname must contain 3–24 Latin letters, numbers or _.": "apiError3", "Please enter valid first and last names.": "apiError4", "Password must be 12–72 characters.": "apiError5", "Nickname already in use.": "apiError6", "Temporarily locked. Try again later.": "apiError7", "Invalid nickname or password.": "apiError8", "Select the message type.": "apiError9", "Write 10–800 characters.": "apiError10", "Please wait 25 seconds between messages.": "apiError11", "Invalid moderation request.": "apiError12", "Reply must be 10–800 characters.": "apiError13", "Message not found.": "apiError14", "Invalid message ID.": "apiError15", "Database connection or query failed. Contact the site owner.": "apiError16", "The site is not configured or temporarily unavailable.": "apiError17", "Security token expired. Refresh and retry.": "apiError18", "Request is too large.": "apiError19", "Invalid JSON.": "apiError20", "Please log in first.": "apiError21", "Forbidden.": "apiError22", "Too many attempts. Try again later.": "apiError23"};
+
 const $ = id => document.getElementById(id);
 const storageKey = 'lev-lang-v1';
-let language = localStorage.getItem(storageKey) || 'en';
+let language = new URLSearchParams(location.search).get('lang') || localStorage.getItem(storageKey) || 'en';
 if (!['en','ru','kk','cpp'].includes(language)) language = 'en';
 let lastNormal = 'en', session = {user:null,csrf:null,unread:0}, pendingCompose = null, modalMode = null, modalReturnFocus = null;
 function T(key) {return (dictionary[language === 'cpp' ? 'en' : language] || dictionary.en)[key] || dictionary.en[key] || key;}
@@ -208,6 +215,13 @@ function setLanguage(value) {
   localStorage.setItem(storageKey, language);
   $('language').value = language;
   document.documentElement.lang = language === 'cpp' ? 'en' : language;
+  document.title = T('metaTitle');
+  document.querySelector('meta[name="description"]').content = T('metaDescription');
+  document.querySelector('meta[property="og:title"]').content = T('metaTitle');
+  document.querySelector('meta[property="og:description"]').content = T('metaDescription');
+  document.querySelectorAll('[data-i18n-alt]').forEach(el=>el.alt=T(el.dataset.i18nAlt));
+  document.querySelectorAll('[data-privacy-link]').forEach(el=>el.href='privacy.php?lang='+encodeURIComponent(language==='cpp'?'en':language));
+  document.querySelectorAll('#guestbookFeed time[datetime]').forEach(el=>el.textContent=dateLabel(el.dateTime));
   document.body.classList.toggle('cpp-mode', language === 'cpp');
   $('standardSite').hidden = language === 'cpp';
   $('cppSite').hidden = language !== 'cpp';
@@ -233,7 +247,7 @@ async function request(action, method='GET', data=null) {
   if (method !== 'GET') {opts.headers['Content-Type']='application/json';opts.headers['X-CSRF-Token']=session.csrf || '';opts.body=JSON.stringify(data || {});}
   const response = await fetch(`api.php?action=${encodeURIComponent(action)}`, opts);
   let json;try{json=await response.json();}catch{throw Error(T('serverError'));}
-  if (!response.ok || !json.ok) throw Error(json.error || T('serverError'));
+  if (!response.ok || !json.ok) throw Error(T(apiErrorKeys[json.error] || 'serverError'));
   return json;
 }
 async function refreshSession(){
@@ -318,7 +332,7 @@ async function loadDashboardMessages(which){
     list.replaceChildren();if(!json.messages.length){list.append(makeNote('p','feed-empty',T(which==='mine'?'noPrivate':'noInbox')));return;}
     for(const m of json.messages){
       const card=makeNote('article','modal-msg','');
-      const name=which==='inbox'?`@${m.nickname} (${m.first_name} ${m.last_name}) · ${m.visibility}`:`${T('messageVisibilityPrivate')}`;
+      const name=which==='inbox'?`@${m.nickname} (${m.first_name} ${m.last_name}) · ${T(m.visibility==='private'?'messageVisibilityPrivate':'messageVisibilityPublic')}`:`${T('messageVisibilityPrivate')}`;
       card.append(makeNote('h4','',name),makeNote('time','',dateLabel(m.created_at)),makeNote('p','',m.body));
       if(m.reply_text){const reply=makeNote('div','response','');reply.append(makeNote('strong','',T('ownerReply')+' '),makeNote('span','',m.reply_text));card.append(reply);}
       else if(which==='mine') card.append(makeNote('p','modal-hint',T('pendingReply')));
@@ -372,7 +386,7 @@ function executeCommand(value){const cmd=value.trim().toLowerCase();if(!cmd)retu
   terminalLog(cmd,commands[cmd] || `${cmd}: command not found. Try help.`);
 }
 // Bind controls once. All user-generated text is inserted with textContent rather than HTML.
-document.querySelector('a[href="privacy.php"]').addEventListener('click',e=>{e.currentTarget.href='privacy.php?lang='+encodeURIComponent(language==='cpp'?'en':language);});
+
 $('year').textContent=new Date().getFullYear();
 $('language').addEventListener('change',e=>setLanguage(e.target.value));
 $('menuBtn').addEventListener('click',()=>{const open=document.querySelector('.nav-links').classList.toggle('open');$('menuBtn').setAttribute('aria-expanded',String(open));});
@@ -394,6 +408,12 @@ document.addEventListener('keydown',e=>{
 });
 $('cppRun').onclick=()=>executeCommand('run');$('cppContact').onclick=()=>openCompose('private');$('cppBack').onclick=()=>setLanguage('en');
 $('terminalForm').onsubmit=e=>{e.preventDefault();const value=$('terminalInput').value;$('terminalInput').value='';executeCommand(value);};
+document.addEventListener('invalid',event=>{
+ const el=event.target;if(!el.matches('#dialogForm input,#dialogForm textarea'))return;
+ el.setCustomValidity('');
+ const v=el.validity;el.setCustomValidity(T(v.valueMissing?'invalidRequired':v.patternMismatch?'invalidPattern':v.tooShort||v.tooLong?'invalidLength':'invalidOther'));
+},true);
+document.addEventListener('input',event=>{if(event.target.matches('#dialogForm input,#dialogForm textarea'))event.target.setCustomValidity('');});
 setLanguage(language);
 refreshSession();
 refreshGuestbook();

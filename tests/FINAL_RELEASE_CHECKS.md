@@ -7,7 +7,9 @@ Public HTTPS: https://lev1106.infinityfree.me/
 - RU/KK/EN to C++: English account UI, HTML language `en`, vertical line-number display (`white-space: pre`). Lyceum No. 165 appeared in the education section for EN, RU and KK.
 - Session API returned HTTP 200, a valid CSRF token and a signed-out session. Administrator role verified. Two existing public notes hidden using moderation. A demo visitor registered, posted a public note, sent a private message, received an administrator reply and saw it in My Messages. The private message was absent from the public guestbook; the administrator inbox control was absent from the ordinary visitor dashboard. An additional public demo note was posted by the owner.
 - The screenshots are authentic captures of the live site. Only demonstration private messages are reproduced.
-- Full local re-verification on 4 December 2026 with PHP 8.5.13 and PDO MySQL: 6/6 PHP syntax, 2/2 JavaScript syntax, 10/10 input validation, 10/10 translation/regression, 19/19 static architecture/privacy. Total 47/47. Complete test output follows.
+- On 4 December, the metadata, accessibility labels, API error wording and privacy-page localization were corrected. The three hosted files (index.php, privacy.php, assets/app.js) were uploaded over verified FTPS and retrieved byte-for-byte. The public Chromium check confirmed three localized metadata sets, three privacy languages and return navigation, English C++ mode, 16/16 viewport combinations and zero JavaScript errors. Live JavaScript version: 543de69bddba.
+- The 3 December screenshots document the preceding verified hosted release and the live visitor/owner interaction; server-side account and messaging logic was unchanged by the localization update.
+- Final local verification on 4 December 2026, PHP 8.5.13: PHP syntax 6/6, JavaScript syntax 2/2, PHP validation 10/10, localization/regression 13/13, static architecture/privacy 19/19. Total 50/50.
 
 ```text
 === PHP syntax ===
@@ -40,6 +42,9 @@ PASS Live user content rendered with textContent
 PASS C++ always uses English dictionary and course names
 PASS C++ line numbers preserve newlines
 PASS Previous school is localized in EN/RU/KK
+PASS Localized page metadata and accessibility labels
+PASS Every API failure has three-language UI wording
+PASS Privacy notice contains localized metadata and no publication placeholder
 === Static architecture and privacy checks ===
 PASS All main navigation anchors exist
 PASS Anonymous public content is in server HTML
