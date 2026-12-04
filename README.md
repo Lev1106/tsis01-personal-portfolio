@@ -69,7 +69,7 @@ Run `bash tests/run.sh` and review `docs/TEST_PLAN.md` and `tests/TEST_RESULTS.m
 
 ## Assignment evidence
 
-The required five-item submission is prepared: `01_Report.pdf` (exported from the editable Google Docs report), `02_Source.zip` (this repository with version history), `03_AI_Evidence.pdf` (six exchanges and evaluations), `04_Demo.txt` (public URL, source revision and limitations) and `05_presentation.pptx` (development overview). See `docs/SUBMISSION.md` for the checklist. The public deployment is verified at https://lev1106.infinityfree.me/.
+The required four-item submission is prepared: `01_Report.pdf` (exported from the editable Google Docs report), `02_Source.zip` (this repository with version history), `03_AI_Evidence.pdf` (six exchanges and evaluations) and `04_Demo.txt` (public URL, source revision and limitations). See `docs/SUBMISSION.md` for the checklist. The public deployment is verified at https://lev1106.infinityfree.me/.
 
 ## Final release (3 December 2026)
 
@@ -77,4 +77,4 @@ The archived public front end matches the live HTML, JavaScript and CSS verified
 
 The original seven-commit project snapshot is preserved by the `tsis01-first-usable` Git tag. The original implementation exchange is included in the separate AI evidence PDF. The final source archive also has a private remote at https://github.com/Lev1106/tsis01-personal-portfolio.
 
-Final localization release (4 December 2026): the hosted metadata, API feedback and privacy navigation support the three required languages. The complete local suite passed 50/50 checks; the public browser passed 16 layout checks. Release tag: tsis01-final-20261204-l10n.
+Final localization release (4 December 2026): the hosted metadata, API feedback and privacy navigation support the three required languages. The complete local suite passed 50/50 checks; the public browser passed 16 layout checks. Release tag: tsis01-final-20261204-submission.
