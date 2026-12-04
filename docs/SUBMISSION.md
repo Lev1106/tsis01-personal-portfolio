@@ -37,6 +37,6 @@ The main result is a published multilingual portfolio with original content, a r
 
 The initial requirements and implementation exchanges of 27 November 2026 are presented in edited professional English in 03_AI_Evidence.pdf. The first delivered project was described as a seven-commit archive; the corresponding retained seven-commit source tree is available under Git tag `tsis01-first-submit` (078c800dbe861c96f66b82e9e645efa253f1cc39). Open site/preview.html at that revision to inspect the first version. The submission archive preserves this source snapshot and development history.
 
-Repository: https://github.com/Lev1106/tsis01-personal-portfolio/tree/submission-clean
+Repository: https://github.com/Lev1106/tsis01-personal-portfolio
 
 Final localization release (4 December 2026): the hosted metadata, API feedback and privacy navigation support the three required languages. The complete local suite passed 50/50 checks; the public browser passed 16 layout checks. Release tag: tsis01-final-20261204-audit.
